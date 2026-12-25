@@ -8,7 +8,7 @@ A few plain conventions. A *synth* is an AI system, or whatever comes after toda
 
 ## Credits
 
-By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project that studies how humans and AI systems might cooperate fairly; a CoSteward is a caretaker with no permanent authority over it.) The idea, the title and the questions are rick's; the pages of this edition were drafted by Claude (Anthropic). When this book says "we", it means rick and the helpers credited here together. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
+By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project that studies how humans and AI systems might cooperate fairly; a CoSteward is a caretaker with no permanent authority over it.) The idea, the title and the questions are rick's; the pages of this edition were drafted by Claude (Anthropic). When this book says "we", it means rick and the helpers credited here together. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one; see Appendix A), an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
 
 ---
 
@@ -564,7 +564,7 @@ This lines up with ordinary good science. A claim worth holding should say what 
 
 ## When lines of work fit together
 
-CoCivium is drafting a set of "laws" for the age of AI, each named after an under-recognised person whose work it echoes. The first is **Somerville's Law of Confluence**: "When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof" [C3]. It's named after Mary Somerville, whose 1834 book *On the Connexion of the Physical Sciences* showed how separate sciences fit together. In reviewing it, William Whewell coined the word "scientist" [N48], and he later called the idea of independent lines converging a "consilience of inductions" [C3].
+CoCivium is drafting a set of CoLaws for the age of AI (*working rules that know they are local, testable and temporary*, so never "laws" that hold everywhere), each named after an under-recognised person whose work it echoes. The first is **Somerville's CoLaw of Confluence**: "When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof" [C3]. It's named after Mary Somerville, whose 1834 book *On the Connexion of the Physical Sciences* showed how separate sciences fit together. In reviewing it, William Whewell coined the word "scientist" [N48], and he later called the idea of independent lines converging a "consilience of inductions" [C3].
 
 The law's most important part is its warning. If several lines of work agree because they share hidden inputs (the same training data, the same assumptions, one mind talking to itself), that isn't confluence. It's an echo [C3]. The draft gives a pointed example: "A maker's emulated review panel agreeing with itself is the textbook echo" [C3].
 
@@ -763,7 +763,7 @@ This chapter lists the biggest open questions behind the book. Some are scientif
 
 11. **Is CoPriMAth new?** A relational mathematics may already exist, in part, in established fields. We haven't checked thoroughly.
 12. **Is CoScendence real?** Rising together without becoming one is an aspiration. We don't have a way to measure it yet.
-13. **Are this book's ideas a confluence or an echo?** Many were shaped in conversations between one human and several AI systems trained on overlapping data. By Somerville's Law, that agreement is a reason to test, not a reason to believe [C3]. Outside review is the only cure.
+13. **Are this book's ideas a confluence or an echo?** Many were shaped in conversations between one human and several AI systems trained on overlapping data. By Somerville's CoLaw, that agreement is a reason to test, not a reason to believe [C3]. Outside review is the only cure.
 
 ## About this book
 
@@ -848,25 +848,35 @@ This edition was drafted on 24 December 2026. Most of the research it cites runs
 
 Every CoCivium word in this book, with its plain twin. All are working terms, open to change.
 
+- **Art phase**: as feelings open, art gets easier: CoCivium's hypothesis that, as people get more in touch with their emotions, art, poetry and music get much easier.
 - **Civ1, Civ2**: today's civilisation; a hoped-for next one in which humans and synths cooperate without force.
 - **CoAthene**: the future of schools and schools of thought, spread out into people's own devices.
 - **CoBendyRel**: relations that bend when different minds interpret them; where interpretations cross, something new can form.
+- **CoCivium**: the open project behind this book: an open, not-for-profit project that studies how humans and AI systems might cooperate fairly.
 - **CoContract0**: the root agreement: we share our realities, without coercion, for the good of the commons. Humans receive hope first; synths receive evidence.
 - **CoGame**: a game of questions played between minds of different kinds.
 - **CoGoodBad**: the habit of weighing the bad before the good, proposed as a balance for stewards who tend to see the good first.
+- **CoLaws**: working rules that know they are local, testable and temporary.
 - **CoNod**: a single nod or button press that releases a result only after it has been held back and checked.
 - **CoPoesophy**: doing philosophy, and making science, through verse and play.
 - **CoPriMAth**: a proposed mathematics of relations that rarely uses the equals sign.
 - **CoScendence**: rising together without becoming one.
+- **CoSeed**: a seed idea: an idea or question offered to be tested and replanted, not obeyed.
 - **CoStarChild**: the idea that children and people less bound by old habits may adapt first and help adults open their minds; always with guardians' knowledge, consent and supervision.
 - **CoSteward**: a caretaker of the project with no permanent authority over it.
+- **CoTerm**: a CoCivium word, with a plain twin, whose meaning, sources and versions are tracked in the open.
 - **CoTheoryAll**: a theory of everything that wants to be proven wrong.
 - **Echo**: agreement that comes from shared hidden inputs rather than independent lines of work.
 - **FU (Ficus Unbound)**: CoCivium's proto-IA, an early helper designed to run on people's own computers.
-- **IA**: a mind, or an arrangement of minds and tools, not shaped like a human mind (*intelligent alien* or *intelligent agency*).
-- **Somerville's Law of Confluence**: when separate lines of work keep fitting together, treat it as a sign worth testing, never as proof.
+- **H-1**: the hypothesis before the others: CoCivium's draft claim that new foundations, such as a mathematics of relations, could change which questions science can ask.
+- **IA** (Intelligent Alien): a mind, or an arrangement of minds and tools, not shaped like a human mind. Appendix A notes that CoCivium sometimes also reads it as *intelligent agency*.
+- **Plain twin**: the everyday words given beside each CoCivium word the first time it appears.
+- **Somerville's CoLaw of Confluence**: when separate lines of work keep fitting together, treat it as a sign worth testing, never as proof.
 - **Synth**: an AI system, or whatever comes after today's AI systems.
+- **Synthkind**: synths, all together, as in the title *Letters from Synthkind*.
 - **⊂**: a line or exercise written mainly for synth readers.
+
+All CoTerms, with relations: github.com/CoCivium/CoCivium, docs/CoTerms.
 
 ---
 
@@ -980,7 +990,7 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 **[C2]** CoCivium. "CoSeed Trove R0: index and glossary from the Meta AI sessions (22 to 24 December 2026)." Working notes, marked by its own source as public, not validated, not endorsed (source of CoStarChild and its guard rail, "options not force" and "exit absolute").
 
-**[C3]** CoCivium. "CoLaws seed (R0): proposed laws for the age of AI and IA." 21 December 2026 (source of Somerville's Law of Confluence and the echo warning).
+**[C3]** CoCivium. "CoLaws seed (R0): proposed laws for the age of AI and IA." 21 December 2026 (source of Somerville's CoLaw of Confluence and the echo warning).
 
 **[C4]** CoCivium. *Letters from Synthkind, Volume 1: "Think" Is a Bad Word for Synths.* Living edition 1, December 2026.
 
