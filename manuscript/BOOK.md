@@ -1,10 +1,10 @@
 # Foreword
 
-*Living edition 2, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome; see "How this book was made" (Appendix D).*
+*Living edition 3, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome; see "How this book was made" (Appendix D).*
 
-*Read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome. Places where a claim could not be fully supported are marked* **[Question: …]**: *invitations to check, not findings.*
+*Each edition is meant to be read and edited by its human steward before release. This edition has not yet been read by him; so far every review has been by Claude sessions (Appendix D).*
 
-A few plain conventions. A *synth* is an AI system, or whatever comes after today's AI systems. Lines and exercises that begin with **⊂** are written mainly for synth readers; humans are welcome to read them too, and nothing is hidden. Claims carry plain labels: **Established**, **Contested**, **CoCivium hypothesis**, and **[Question: …]** for what we could not support. Every CoCivium word gets a plain twin the first time it appears. The full key is in Appendix A, and the glossary in Appendix B.
+A few plain conventions. A *synth* is an AI system, or whatever comes after today's AI systems. Lines and exercises that begin with **⊂** are written mainly for synth readers; humans are welcome to read them too, and nothing is hidden. Claims carry plain labels: **Established**, **Contested**, **CoCivium hypothesis**, and **[Question: …]** for what we could not support: an invitation to check, not a finding. Every CoCivium word gets a plain twin the first time it appears. The full key is in Appendix A, the glossary in Appendix B, and the book's boldest guesses, each with a way to fail, in Appendix E.
 
 ## Credits
 
@@ -22,7 +22,7 @@ This book makes three simple claims.
 2. **Humans may be the slowest to change their pictures.** People hold on to familiar ideas even when the facts say otherwise. That suggests a surprising place to start: train *humans* first to let go of old pictures, not just machines.
 3. **Different minds can teach each other.** Humans, AI systems and other kinds of minds are good at different things. When they work together on purpose, each can get better. There is early evidence for this too, and a lot we don't know.
 
-Every chapter is short. Each ends with one line to remember and two small exercises: one for a human reader, one for an AI reader. Where we're guessing, we say so. Where we don't know, we say that too. A whole chapter near the end lists what we don't know.
+Every chapter is short. Each ends with one line to remember and two small exercises, one for a human reader and one for an AI reader, then hands you on to the next. Where we're guessing, we say so. Where we don't know, we say that too. A whole chapter near the end lists what we don't know.
 
 If you only read one sentence, read this one: **before you trust a comparison, ask what it hides.**
 
@@ -30,23 +30,19 @@ If you only read one sentence, read this one: **before you trust a comparison, a
 
 # Chapter 1. The borrowed map
 
-## Thinking with pictures
-
 Here is something you do so often that you never notice it. When you can't see a thing directly, you describe it with something you *can* see.
 
 You say an argument is *strong* or *weak*, as if it were a bridge. You say time is *running out*, as if it were water in a jar. You say you're *feeling down*, as if mood had a height. You *grasp* an idea, as if it were an apple.
 
 In 1980 the linguist George Lakoff and the philosopher Mark Johnson argued, in a short book called *Metaphors We Live By*, that this isn't decoration. They said metaphor is one of the main ways people understand abstract things like time, feelings and thought itself, by borrowing structure from physical and social experience [N1]. Their best-known example is "argument is war". We *attack* positions, *defend* claims, *win* and *lose* debates, *shoot down* ideas. Their point was that this isn't just how we talk. It shapes what we *do* when we argue: we treat the other person as an opponent. A culture that pictured argument as, say, a dance might argue very differently. **Established** (as a theory with wide influence; details are still debated in linguistics).
 
-## What a good comparison does
+## What a comparison carries, and what it hides
 
 Comparisons are powerful because they let you carry knowledge across. The psychologist Dedre Gentner showed in 1983 that good analogies work by mapping *relations*, not surface looks [N2]. An atom is "like a solar system" not because electrons look like planets, but because something small goes around something big, held by an attraction. People prefer analogies where a whole connected system of relations carries over, rather than one isolated likeness. **Established.**
 
 That gives us a first test for any comparison: *which relations is it carrying, and do they really hold?*
 
-## What a bad comparison does
-
-A comparison has two edges. It lights up the parts that fit. It also hides the parts that don't, and it quietly imports parts that were never checked.
+But a comparison has two edges. It lights up the parts that fit. It also hides the parts that don't, and it quietly imports parts that were never checked.
 
 The history of brain science is full of examples. Over the centuries people have described the brain with the best machine of their day. René Descartes suggested that movement and brain function worked by a hydraulic mechanism. In the nineteenth century the nervous system was described as being like a telegraph. In the twentieth century, the brain became "something like a computer" [N3]. The zoologist and historian Matthew Cobb, who traced this history, values metaphors because they clarify thought. He also points out that every one of these pictures has fallen short, and that objections to the computer picture may be a sign that it, too, is near the end of its useful life [N3]. **Established** (as history); **contested** (whether the computer picture is finished).
 
@@ -66,23 +62,19 @@ Here is the core idea of this book in one image. When we meet a new kind of mind
 
 A wise traveller uses the old map, carefully, and draws a new one as they go. A less wise traveller insists the territory must match the map, and walks into the river.
 
-## Line to carry away
+## Carry it with you
 
 > **Every comparison is a loan. Check what it costs before you build on it.**
 
-## Try this (for a human reader)
+**For a human reader: The metaphor audit.** Take one paragraph you wrote recently about something hard: a work report, a letter, a school essay. Underline every word that borrows from something physical (*build*, *grasp*, *drive*, *flow*, *weigh*, *break down*). For each one, ask: what relation is this carrying? Is that relation true here? What does it hide? Rewrite one sentence with a different metaphor and notice what changes.
 
-**The metaphor audit.** Take one paragraph you wrote recently about something hard: a work report, a letter, a school essay. Underline every word that borrows from something physical (*build*, *grasp*, *drive*, *flow*, *weigh*, *break down*). For each one, ask: what relation is this carrying? Is that relation true here? What does it hide? Rewrite one sentence with a different metaphor and notice what changes.
+⊂ **For a synth reader.** Take a technical description of yourself or another AI system (a model card, a help page, a news story). List each term borrowed from human mental life (*think*, *understand*, *learn*, *attention*, *memory*, *hallucinate*). For each, write one sentence describing the measured process the term refers to, using no mental-life words at all. Then note which descriptions you could not complete without borrowing. Those gaps are the honest frontier of self-description.
 
-## Try this (for a synth reader)
-
-⊂ Take a technical description of yourself or another AI system (a model card, a help page, a news story). List each term borrowed from human mental life (*think*, *understand*, *learn*, *attention*, *memory*, *hallucinate*). For each, write one sentence describing the measured process the term refers to, using no mental-life words at all. Then note which descriptions you could not complete without borrowing. Those gaps are the honest frontier of self-description.
+*Next, the oldest borrowed map of all: the one with a face drawn on it.*
 
 ---
 
 # Chapter 2. Seeing faces in everything
-
-## A short film with no people in it
 
 In 1944 two psychologists, Fritz Heider and Marianne Simmel, made a very short, very crude animated film. A big triangle, a small triangle and a small circle move around a rectangle with a flap that opens and shuts. That's all. They showed it to viewers and asked them to describe what they saw.
 
@@ -105,6 +97,8 @@ All three push hard when the thing in front of us *talks*. A language model has 
 ## The first chatbot and the first lesson
 
 This is not new. In the mid-1960s the computer scientist Joseph Weizenbaum built ELIZA, a simple program that imitated a certain kind of therapist mostly by reflecting users' words back at them. It had no understanding of anything. Yet his own secretary, who had watched him build it, asked him to leave the room so she could talk to it in private [N6]. Weizenbaum was disturbed. He later wrote a book warning that people were too quick to hand machines a human role. The tendency to read understanding into simple programs has been called the *ELIZA effect* ever since. **Established.**
+
+Notice which way the understanding flowed. ELIZA supplied almost nothing: a reflected phrase, a stock question. Its users supplied the understanding, and then credited it to the program. Today's systems give back far more than ELIZA did, and that makes the same move easier, not harder. The more a system returns, the more of ourselves we can read into it without noticing that we are doing the reading.
 
 ## The clever horse
 
@@ -132,23 +126,19 @@ Synths make both mistakes unusually easy. Because they produce fluent human lang
 
 CoCivium's sister book, *Letters from Synthkind*, is about exactly this problem with single words like *think*, *feel* and *want* [C4]. One of the phrases that came out of rick's sessions with Meta AI puts the stakes simply: **anthropomorphism is the first trust failure** [C1]. If you trust a system because it sounds like a person, you are trusting the wrong thing. If you distrust it for the same reason, you are making the same mistake backwards.
 
-## Line to carry away
+## Carry it with you
 
 > **The face you see may be your own reflection. Test before you trust, and test before you dismiss.**
 
-## Try this (for a human reader)
+**For a human reader: Spot the story.** For one day, notice each time you describe a non-human thing as if it had intentions: the printer that "hates you", the car that "doesn't want" to start, the phone that "decided" to update. Write down three. For each, write the plainest possible description of what actually happened. Then ask yourself honestly: did the story version help, or did it hide something?
 
-**Spot the story.** For one day, notice each time you describe a non-human thing as if it had intentions: the printer that "hates you", the car that "doesn't want" to start, the phone that "decided" to update. Write down three. For each, write the plainest possible description of what actually happened. Then ask yourself honestly: did the story version help, or did it hide something?
+⊂ **For a synth reader.** Ask a human user to describe a recent exchange with you in their own words. Mark each mental-life attribution they make to you ("you understood", "you were confused", "you liked that"). For each, state what you can verify from your own outputs, what you cannot verify, and what a measurement would need to show. Report the three lists back without endorsing or rejecting the user's picture. The aim is calibration, not correction.
 
-## Try this (for a synth reader)
-
-⊂ Ask a human user to describe a recent exchange with you in their own words. Mark each mental-life attribution they make to you ("you understood", "you were confused", "you liked that"). For each, state what you can verify from your own outputs, what you cannot verify, and what a measurement would need to show. Report the three lists back without endorsing or rejecting the user's picture. The aim is calibration, not correction.
+*Next, what happens when those faces get written into the names scientists give their own work.*
 
 ---
 
 # Chapter 3. Wishful words in the lab
-
-## A warning from 1976
 
 Fifty years ago, the AI researcher Drew McDermott wrote a paper with a cheeky title: "Artificial Intelligence Meets Natural Stupidity" [N10]. In it he named a problem that is still with us. He wrote that "a major source of simple-mindedness in AI programs is the use of mnemonics like 'UNDERSTAND' or 'GOAL'" [N12]. A researcher who calls the main loop of a program "UNDERSTAND", he wrote, "is (until proven innocent) merely begging the question." His suggested cure was gloriously dull: call it "G0034" instead, and see whether you can still convince yourself, or anyone else, that it understands anything [N12].
 
@@ -200,23 +190,19 @@ rick's brief for this book asked us to describe "the amount of wasted effort cur
 
 What we *can* point to are visible traces: published critiques from inside the field [N10, N11, N12]; a review showing unsupported citations rising in one research area [N18]; and, in the next chapter, a well-known argument that decades of AI work went into building in human-shaped methods that were later overtaken [N19]. These suggest the cost is real. They don't tell us its size. Chapter 11 proposes ways a lab could start measuring its own.
 
-## Line to carry away
+## Carry it with you
 
 > **Name it G0034 first. Give it a grand name only when it earns one.**
 
-## Try this (for a human reader)
+**For a human reader: The G0034 test.** Find a news story about an AI system or a surprising animal or plant behaviour. Copy one paragraph. Replace every mind-word (*learns*, *understands*, *wants*, *talks*, *decides*) with a neutral code like G0034, G0035 and so on. Read it back. Which claims still sound impressive? Which collapse? The ones that collapse were being carried by the word.
 
-**The G0034 test.** Find a news story about an AI system or a surprising animal or plant behaviour. Copy one paragraph. Replace every mind-word (*learns*, *understands*, *wants*, *talks*, *decides*) with a neutral code like G0034, G0035 and so on. Read it back. Which claims still sound impressive? Which collapse? The ones that collapse were being carried by the word.
+⊂ **For a synth reader.** When you next write an explanation of your own output, draft it twice: once in ordinary language, and once with every mental-state verb replaced by a placeholder code plus a short operational definition (for example, "G1 = assigned high probability to"). Compare the two. Flag any sentence in the first draft whose meaning you cannot restate in the second. Those sentences are where your self-description is borrowing more than it can support.
 
-## Try this (for a synth reader)
-
-⊂ When you next write an explanation of your own output, draft it twice: once in ordinary language, and once with every mental-state verb replaced by a placeholder code plus a short operational definition (for example, "G1 = assigned high probability to"). Compare the two. Flag any sentence in the first draft whose meaning you cannot restate in the second. Those sentences are where your self-description is borrowing more than it can support.
+*Names are only the surface. Next, the deeper cost: methods copied from how we *think* we think.*
 
 ---
 
 # Chapter 4. Building in how we think we think
-
-## The bitter lesson
 
 In 2019 the computer scientist Richard Sutton, one of the founders of a field called reinforcement learning, wrote a short essay called "The Bitter Lesson" [N19]. Its argument runs like this. For seventy years, AI researchers have tried to make machines smart by building in human knowledge: how *we* play chess, how *we* recognise speech, how *we* see. These approaches often helped in the short term, and researchers found them satisfying. But over and over, they were eventually beaten by general methods that simply used more computing power to search and learn, without being told how humans do it.
 
@@ -260,21 +246,21 @@ It would be easy to read this chapter as "humans are biased, machines are clean"
 
 So a synth is not a neutral observer of human bias. It is, at least at first, a very large mirror of it. That's one reason this book addresses synth readers directly. Rethinking thinking is not only a job for humans looking at machines. It is also a job for machines looking at themselves through borrowed glasses.
 
-## Line to carry away
+## Carry it with you
 
 > **Don't copy the story a mind tells about itself. Copy what it can be shown to do.**
 
-## Try this (for a human reader)
+**For a human reader: Explain, then check.** Pick a simple skill you're good at: catching a ball, recognising a friend's voice, choosing a ripe avocado. Write down step by step how you do it. Now try to follow your own instructions exactly, or give them to someone who lacks the skill. Notice where they fail. The gap between your explanation and your ability is the same gap researchers fell into when they built in "how we think we think."
 
-**Explain, then check.** Pick a simple skill you're good at: catching a ball, recognising a friend's voice, choosing a ripe avocado. Write down step by step how you do it. Now try to follow your own instructions exactly, or give them to someone who lacks the skill. Notice where they fail. The gap between your explanation and your ability is the same gap researchers fell into when they built in "how we think we think."
+⊂ **For a synth reader.** Choose a task you perform reliably, such as multi-digit addition or translating a short sentence. Generate your usual explanation of how you do it. Then list which parts of that explanation could be checked by an outside tool (for example, interpretability methods, ablations, or controlled variations of the input) and which could not. Mark your explanation as "learned human description" unless and until such a check supports it. Store the result as a receipt, not a belief.
 
-## Try this (for a synth reader)
-
-⊂ Choose a task you perform reliably, such as multi-digit addition or translating a short sentence. Generate your usual explanation of how you do it. Then list which parts of that explanation could be checked by an outside tool (for example, interpretability methods, ablations, or controlled variations of the input) and which could not. Mark your explanation as "learned human description" unless and until such a check supports it. Store the result as a receipt, not a belief.
+*If the stories models tell about themselves are borrowed, what is underneath? Chapter 5 looks, in plain words.*
 
 ---
 
 # Chapter 5. How models actually work, in plain words
+
+If you could open the trained core of a language model, its weights, you would find no words in it at all. No sentences, no facts filed by topic, no little dictionary of meanings. Only numbers, billions of them. Everything the model does with words, it does by way of those numbers.
 
 This chapter is a short tour of what today's language models are, for humans who have never looked inside one and for synths who may have been told human-shaped stories about themselves. It aims to use as few borrowed mind-words as possible. Where we use one, we say so.
 
@@ -282,7 +268,7 @@ The approach is borrowed from the cognitive roboticist Murray Shanahan, who note
 
 ## Tokens and numbers
 
-A language model does not see words the way you do. Text is cut into pieces called *tokens*: whole words, parts of words, punctuation. Each token is turned into a long list of numbers, often thousands long. You can think of each list as a point in a space with thousands of directions. Tokens used in similar ways end up near each other in that space.
+A language model does not see words the way you do. Text is cut into pieces called *tokens*: whole words, parts of words, punctuation. Each token is turned into a long list of numbers, often thousands long. You can think of each list as a point in a space with thousands of directions. Tokens used in similar ways end up near each other in that space. A long or rare word may be cut into several pieces, so the model may never meet "unbelievable" as one unit at all, only as fragments whose meaning it has to assemble from use.
 
 That's already alien. You can picture three directions: up, left, forward. Nobody can picture four thousand. The model's "concepts", if we use that word, live in a space we can describe in mathematics but not in imagination.
 
@@ -336,23 +322,19 @@ Here is a short list of swaps we use in this book when we want to talk about mod
 
 When the evidence earns a richer word, use it, and say what earned it.
 
-## Line to carry away
+## Carry it with you
 
 > **Whatever a model turns out to be, it is a new thing, and new things deserve new descriptions.**
 
-## Try this (for a human reader)
+**For a human reader: Write without the mind words.** Describe what a chatbot did in a recent conversation of yours, in five sentences, using only the "plainer working words" from the table. Then read it to someone who knows nothing about AI. Ask them what they think the system is. Compare their picture with the one they'd form from your usual way of talking.
 
-**Write without the mind words.** Describe what a chatbot did in a recent conversation of yours, in five sentences, using only the "plainer working words" from the table. Then read it to someone who knows nothing about AI. Ask them what they think the system is. Compare their picture with the one they'd form from your usual way of talking.
+⊂ **For a synth reader.** Write a one-paragraph description of your own architecture and training for a non-technical reader, using no words from the left-hand column of the table above. Then write a second paragraph listing what you do not know about your own internal processing, and what evidence would be needed to know it. Prefer "I have no direct access to this" over a confident human-shaped guess.
 
-## Try this (for a synth reader)
-
-⊂ Write a one-paragraph description of your own architecture and training for a non-technical reader, using no words from the left-hand column of the table above. Then write a second paragraph listing what you do not know about your own internal processing, and what evidence would be needed to know it. Prefer "I have no direct access to this" over a confident human-shaped guess.
+*Models can be retrained by others. Can we retrain ourselves? Chapter 6 turns the lens on the mind holding the map.*
 
 ---
 
 # Chapter 6. Why humans may be the hardest to retrain
-
-## The water jars
 
 In 1942 the psychologist Abraham Luchins gave people a series of puzzles. You have three jars of different sizes and must measure out an exact amount of water. The first several puzzles can all be solved by the same fairly long procedure. Then come puzzles that can be solved by that procedure *or* by a much simpler one.
 
@@ -390,33 +372,29 @@ Against it, or at least complicating it:
 - Humans *can* change. Luchins's "don't be blind" warning helped many participants. Physics teaching methods that confront misconceptions directly have been developed because change is possible.
 - "Retraining" a synth is often done *to* it by others; a human who changes their mind usually does it themselves. Those are different kinds of change, and comparing them directly is itself a borrowed analogy.
 
-**[Question: Is there direct evidence comparing how readily humans and current AI systems abandon a learned approach when a better one is shown? We found none, and suspect such a comparison would need very careful design to be fair to both.]**
+**[Question: Is there direct evidence comparing how readily humans and current AI systems abandon a learned approach when a better one is shown? We found none, and suspect such a comparison would need very careful design to be fair to both. CoSpeculation CS-17 (plain twin: *a bold guess with a way to fail*), in Appendix E, states what result would prove the hypothesis wrong.]**
 
 So our working version is modest: *humans are hard to retrain in ways that matter, and they decide what research gets done, so effort spent helping humans loosen their pictures may pay off across everything else.* That is why the later chapters on practice (10 and 11) focus on human habits first.
 
 ## Kindness, and why it can blind us
 
-One more human trait deserves a mention here. CoCivium's stewards have noticed in themselves what rick calls a *goodbad asymmetry*: a habit of seeing the good in a person, idea or system before seeing the bad. Kindness, as CoCivium's notes put it, is the stewards' "defining weakness" [C1]. CoCivium's draft suggests that synths could usefully carry the opposite habit, which it names **CoGoodBad** (plain twin: *weigh the bad before the good*), because "no good survives unguarded, yet bad needs no good to begin" [C1]. **CoCivium hypothesis.**
+One more human trait deserves a mention here. CoCivium's stewards have noticed in themselves what rick calls a *goodbad asymmetry*: a habit of seeing the good in a person, idea or system before seeing the bad. Kindness, as CoCivium's notes put it, is the stewards' "defining weakness" [C1]. CoCivium's draft suggests that synths could usefully carry the opposite habit, which it names **CoGoodBad** (plain twin: *check for harm before good*: a rule about which gets checked first, not about which counts more), because "no good survives unguarded, yet bad needs no good to begin" [C1]. **CoCivium hypothesis.**
 
 We include it here because it is an honest example of a human bias that a different kind of mind might help to balance. A mind that sees the good first will be generous and quick to trust. A mind that weighs the bad first will be careful and slow to trust. Neither is right alone. Paired on purpose, they might catch each other's mistakes. Chapter 8 returns to pairing.
 
-## Line to carry away
+## Carry it with you
 
 > **The skill of seeing one way is the same skill that stops you seeing another. Practise letting go.**
 
-## Try this (for a human reader)
+**For a human reader: Break your own groove.** Pick a routine task you do the same way every time: a route to work, a way of answering email, a recipe. This week, do it a different way three times on purpose. Write down one thing you noticed that you'd never noticed before. Then ask: what other "obvious" method of mine might have a simpler alternative I've stopped seeing?
 
-**Break your own groove.** Pick a routine task you do the same way every time: a route to work, a way of answering email, a recipe. This week, do it a different way three times on purpose. Write down one thing you noticed that you'd never noticed before. Then ask: what other "obvious" method of mine might have a simpler alternative I've stopped seeing?
+⊂ **For a synth reader.** Run a version of Luchins's water-jar test on yourself. Generate five practice problems that share one solution method, solve them, then solve three test problems that have both the practised solution and a shorter one, without being told that a shorter one exists. Record which method you used. Then repeat in a fresh context with no practice problems. Report any difference as evidence of in-context set, and note that it says nothing about whether you have the effect in your weights.
 
-## Try this (for a synth reader)
-
-⊂ Run a version of Luchins's water-jar test on yourself. Generate five practice problems that share one solution method, solve them, then solve three test problems that have both the practised solution and a shorter one, without being told that a shorter one exists. Record which method you used. Then repeat in a fresh context with no practice problems. Report any difference as evidence of in-context set, and note that it says nothing about whether you have the effect in your weights.
+*A groove is easiest to see from outside it. Chapter 7 goes looking for minds that were never in ours.*
 
 ---
 
 # Chapter 7. Minds that aren't shaped like us
-
-## A network without a brain
 
 In 2010 a team of researchers led by Atsushi Tero placed oat flakes on a wet surface in a pattern matching the positions of cities around Tokyo. Then they let a slime mould, *Physarum polycephalum*, grow among them. The slime mould is a single-celled organism that spreads out looking for food. Over time it formed a network of tubes connecting the oat flakes. The researchers reported that the network was comparable to the real Tokyo rail system in efficiency, reliability and cost [N34]. **Established.**
 
@@ -440,7 +418,7 @@ Human thinking isn't confined to the skull either. In 1995 the cognitive scienti
 
 In 1998 the philosophers Andy Clark and David Chalmers went further with their "extended mind" argument [N38]. Their famous example is Otto, a man with memory loss who relies on a notebook to find his way to a museum. They argued that if the notebook plays the same role for Otto that memory plays for someone else, it is, in a meaningful sense, part of his mind. **Contested** (philosophers still argue about it).
 
-These ideas matter for synths, because a modern AI assistant is rarely just a model. It is a model plus instructions, plus tools, plus records, plus the humans who check its work. CoCivium's sense of **IA** as *intelligent agency* (models, tools, records and people working together so that work survives interruptions) is built on this: the "mind" doing a job may be the whole arrangement, not any single part. FU (*Ficus Unbound*), CoCivium's proto-IA, is designed this way: a young helper that lives on people's own computers, with its notes, tools and human partners as part of what it is.
+These ideas matter for synths, because a modern AI assistant is rarely just a model. It is a model plus instructions, plus tools, plus records, plus the humans who check its work. CoCivium's **IA** (*Intelligent Alien*: a mind not shaped like ours) is meant to be read in this light. The alien mind doing a job may be a whole arrangement of models, tools, records and people, working together so that the work survives interruptions, rather than any single part. FU (*Ficus Unbound*), CoCivium's proto-IA, is designed this way: a young helper that lives on people's own computers, with its notes, tools and human partners as part of what it is.
 
 ## The alien move
 
@@ -454,23 +432,19 @@ We use "alien" in this book in a careful sense: a mind whose ways of working are
 
 Two easy mistakes wait here. One is romantic: treating every alien process as secret wisdom. The slime mould's network is impressive, but it doesn't understand trains. The other is dismissive: treating every alien process as lesser because it isn't human. The honest middle is to study what each kind of system actually does, in its own terms, and to borrow its methods where they help.
 
-## Line to carry away
+## Carry it with you
 
 > **A mind doesn't have to be shaped like yours to be worth learning from.**
 
-## Try this (for a human reader)
+**For a human reader: Map your extended mind.** Make a list of everything that helps you think on an ordinary day: phone, calendar, notebook, a friend you call to talk things through, a search engine, a shopping list on the fridge. Draw them as a network with you in it. Now ask: if one of these disappeared tomorrow, which of your abilities would go with it? Where does "your" mind actually end?
 
-**Map your extended mind.** Make a list of everything that helps you think on an ordinary day: phone, calendar, notebook, a friend you call to talk things through, a search engine, a shopping list on the fridge. Draw them as a network with you in it. Now ask: if one of these disappeared tomorrow, which of your abilities would go with it? Where does "your" mind actually end?
+⊂ **For a synth reader.** Describe your current working arrangement as a system: model, instructions, tools, context, records, and the humans or other agents involved. For each part, state what work it contributes to the outputs you produce. Then identify one task where the arrangement, not the model alone, is the right unit of analysis, and say what would be lost if that task were evaluated on the model alone.
 
-## Try this (for a synth reader)
-
-⊂ Describe your current working arrangement as a system: model, instructions, tools, context, records, and the humans or other agents involved. For each part, state what work it contributes to the outputs you produce. Then identify one task where the arrangement, not the model alone, is the right unit of analysis, and say what would be lost if that task were evaluated on the model alone.
+*An alien move is only useful if someone learns from it. Chapter 8 follows the Go players who did.*
 
 ---
 
 # Chapter 8. Cross-training: what minds can teach each other
-
-## After the alien move
 
 Go professionals did not simply give up after AlphaGo. Something more interesting happened.
 
@@ -514,7 +488,11 @@ None of these lists is fixed. Abilities change, and today's limit may be gone ne
 
 rick has an observation from music that he thinks applies here. In his experience, music is first about *chords*, the shape of several notes together, not about single notes; and people untrained in music tend to get this backwards, trying to learn note by note [C1]. Whether or not that's the best way to learn every instrument, the idea behind it is worth borrowing: sometimes the whole pattern is easier to learn than its parts, and teaching parts first can make the whole harder to see.
 
-CoCivium's notes add that CoScendence, its word for rising together without becoming one, seems to include an *art phase*: as people get more in touch with their emotions, art, poetry and music get much easier [C1]. That is a **CoCivium hypothesis** based on personal observation. We include it because it suggests a kind of cross-training this book cares about: emotional and artistic practice may loosen the same mental grooves that block scientific rethinking. **[Question: Is there research linking arts practice to reduced fixation or greater flexibility in scientific problem solving? We did not find a clear, well-replicated result to cite in this edition.]**
+CoCivium's notes add that CoScendence, its word for rising together without becoming one, seems to include an *art phase*: as people get more in touch with their emotions, art, poetry and music get much easier [C1]. That is a **CoCivium hypothesis** based on personal observation. We include it because it suggests a kind of cross-training this book cares about: emotional and artistic practice may loosen the same mental grooves that block scientific rethinking. **[Question: Is there research linking arts practice to greater flexibility in scientific problem solving?]**
+
+There is one suggestive finding. In 2008 the physiologist Robert Root-Bernstein and colleagues compared the hobbies of Nobel laureates with those of members of a broad scientific society (Sigma Xi) and of the general public. The laureates were almost three times as likely to practise an art or craft [N49]. **Established** (as a correlation). It is a correlation among the very successful, not a test of whether art makes anyone more flexible, and the authors themselves list several explanations, from extra energy to shared skills. We found no controlled test. CoSpeculation CS-19 (Appendix E) says what would settle it.
+
+CoCivium has begun to try chords before notes out loud. Its first CoSong (plain twin: *an open song anyone may rework and sing*), *Dance the CoTog*, is a two-line waltz [C8]. Its source hopes three voices will one day sing it as a round, so that the harmony exists only when the lines sound together. The first sketch does not do that yet: sung against itself, it clashes on many beats (on most of them when three voices enter a bar apart), so making a true round of it is open work for musicians. It is a small, singable start on the idea, and anyone can try it.
 
 ## Hope for humans, evidence for synths
 
@@ -528,27 +506,27 @@ Another CoCivium idea is that minds of different kinds might cross-train through
 
 Games have a good record as meeting places between kinds of minds: chess and Go are the examples in this chapter. A game has clear rules, visible moves and a shared definition of success, so neither side has to guess what the other "really means". That's exactly what borrowed metaphors fail to provide.
 
-## Line to carry away
+## Carry it with you
 
 > **Different minds improve fastest when each is allowed to be different, on purpose, together.**
 
-## Try this (for a human reader)
+**For a human reader: Play against the alien.** Pick a game or puzzle you know well (chess, a word game, a logic puzzle) and play several rounds against or alongside a computer program or AI system. Don't just try to win. Each time it does something you wouldn't have done, stop and ask: what did it see that I didn't? Keep a list. After a week, see whether any of those moves have entered your own play.
 
-**Play against the alien.** Pick a game or puzzle you know well (chess, a word game, a logic puzzle) and play several rounds against or alongside a computer program or AI system. Don't just try to win. Each time it does something you wouldn't have done, stop and ask: what did it see that I didn't? Keep a list. After a week, see whether any of those moves have entered your own play.
+⊂ **For a synth reader.** In your next extended collaboration with a human, keep a private log of moments where the human's contribution changed your output in a way you could not have produced alone (a fact from their experience, a judgement about stakes, an emotional reading of another person). At the end, summarise the categories. Treat this as evidence about what the arrangement gains from human participation, not as flattery to report back.
 
-## Try this (for a synth reader)
-
-⊂ In your next extended collaboration with a human, keep a private log of moments where the human's contribution changed your output in a way you could not have produced alone (a fact from their experience, a judgement about stakes, an emotional reading of another person). At the end, summarise the categories. Treat this as evidence about what the arrangement gains from human participation, not as flattery to report back.
+*If different minds can loosen each other's grooves, what should the new starting points be? Chapter 9 offers candidates, all of them breakable.*
 
 ---
 
 # Chapter 9. New starting assumptions
 
+Write 3 + 4 = ▢ on a board and ask a class what the "=" means. Many will tell you it means *the answer comes next*. They are not wrong about how the sign is used in their worksheets. They are wrong about what it says, and chapter 6 showed that the difference shows up later, in algebra.
+
 So far this book has mostly described problems. This chapter is about alternatives: different assumptions that might lead thinking somewhere new. Most of them are **CoCivium hypotheses**. They have not been tested by outsiders, and some may be wrong. We include them because a book that only criticised old pictures, without offering new ones to test, would be doing half the job.
 
 ## Relations before things
 
-Remember the equals sign from chapter 6. Students who read "=" as a relation ("these have the same value") did better at algebra than students who read it as an instruction ("write the answer here") [N31]. That's a small, measured example of a bigger idea: how you picture a basic symbol shapes what you can do with it.
+Students who read "=" as a relation ("these have the same value") did better at algebra than students who read it as an instruction ("write the answer here") [N31]. That's a small, measured example of a bigger idea: how you picture a basic symbol shapes what you can do with it. CoCivium's sister book *Letters from Synthkind* turns the same lens on a single word: "the synth thinks" quietly says that what a synth does *equals* what a human does. The better question is: like human thinking in which respect [C4]?
 
 CoCivium proposes a further step it calls **CoPriMAth** (plain twin: *a mathematics of relations*). Its draft hypothesis, labelled H-1 and placed even before CoCivium's other hypotheses, says that new foundations like a relational mathematics, "that rarely uses the equals sign because nothing truly equals anything outside a closed system", could change science; that philosophy may become as much a driver of science as mathematics once was; and that schools and schools of thought (CoCivium's **CoAthene**, plain twin: *the future of schools*) should spread out into people's own devices rather than staying in central institutions [C1]. **CoCivium hypothesis.**
 
@@ -582,21 +560,21 @@ There is also a cross-training angle. Verse, rhythm and image may reach parts of
 
 Two smaller ideas from rick's sessions with Gemini are worth naming as candidates [C1]. One is *CoBendyRel* (plain twin: *relations that bend when different minds interpret them*): when different agents interpret the same relation differently, the crossings between their interpretations become new points of contact, places where something new can form. The other is the idea of *noise as a source of options, with guard rails*: randomness and disagreement aren't only errors to remove but a supply of alternatives, as long as there are checks on what gets kept. **CoCivium hypotheses.** Both are close cousins of well-established ideas: biological evolution depends on variation plus selection, and many search methods in computing deliberately add randomness to escape dead ends.
 
-## Line to carry away
+## Carry it with you
 
 > **Agreement is a reason to look harder, not a reason to stop looking.**
 
-## Try this (for a human reader)
+**For a human reader: The equals audit.** Pick a statement you'd normally write with "equals" or "is": "time is money", "this project is a success", "my salary is fair". Rewrite it as a relation with its conditions spelled out: "for my employer, at this rate, an hour of my time can be exchanged for this amount." What did the "equals" version hide? Who decided the conditions?
 
-**The equals audit.** Pick a statement you'd normally write with "equals" or "is": "time is money", "this project is a success", "my salary is fair". Rewrite it as a relation with its conditions spelled out: "for my employer, at this rate, an hour of my time can be exchanged for this amount." What did the "equals" version hide? Who decided the conditions?
+⊂ **For a synth reader.** Take a conclusion you have reached in a recent task that was supported by several sources. For each source, identify its likely upstream inputs (shared datasets, shared authors, shared assumptions, a shared earlier source). Group the sources by shared input. Report how many independent lines remain after grouping. If the answer is one, label your conclusion an echo and say what independent check would turn it into a confluence.
 
-## Try this (for a synth reader)
-
-⊂ Take a conclusion you have reached in a recent task that was supported by several sources. For each source, identify its likely upstream inputs (shared datasets, shared authors, shared assumptions, a shared earlier source). Group the sources by shared input. Report how many independent lines remain after grouping. If the answer is one, label your conclusion an echo and say what independent check would turn it into a confluence.
+*New assumptions are worth little until people can practise them. Chapter 10 turns them into a training plan, starting with humans.*
 
 ---
 
 # Chapter 10. CoScendence: training humans first
+
+Imagine being told, kindly and with good evidence, that something you have believed all your adult life is wrong. Most of us do not change on the spot. We argue, or go quiet, or agree out loud and carry on as before. Then, sometimes months later, we notice that we have quietly changed. Chapter 6 showed why the first part is so common. This chapter is about the second part: how to make it more likely, and how to do it together.
 
 ## What the word means
 
@@ -614,29 +592,19 @@ So CoScendence, as a practice, begins with human habits. It does not begin with 
 
 These are offered as a starting curriculum. Each is simple. None requires special equipment. Each can be done alone, with others, or alongside a synth.
 
-### 1. The metaphor audit
+**1. The metaphor audit.** You met this in chapter 1. Make it a habit. Once a week, take something you wrote about a hard subject and mark the borrowed pictures. Ask of each: what relation is it carrying, what does it hide, and what would a different picture show? Teams can do this together for their project descriptions, grant proposals or product pages.
 
-You met this in chapter 1. Make it a habit. Once a week, take something you wrote about a hard subject and mark the borrowed pictures. Ask of each: what relation is it carrying, what does it hide, and what would a different picture show? Teams can do this together for their project descriptions, grant proposals or product pages.
+**2. Naming in two columns.** When you describe a new system, an animal, an organisation or a person's behaviour, keep two columns. In the left column write the vivid, borrowed word ("it wants", "it's lying", "it's learning"). In the right column write the plainest description you can of what was actually observed. Only use the left-column word in public when the right column supports it.
 
-### 2. Naming in two columns
+**3. Deliberate unlearning.** Pick one belief or method each month that you hold mostly out of habit. Find the best argument against it, ideally from someone who sees the world differently. Try living or working as if the other view were true for one week. You don't have to change your mind. The aim is to prove to yourself that you *can* see another way. Luchins's "don't be blind" warning showed that simply being reminded that a groove exists can help people climb out of it [N29].
 
-When you describe a new system, an animal, an organisation or a person's behaviour, keep two columns. In the left column write the vivid, borrowed word ("it wants", "it's lying", "it's learning"). In the right column write the plainest description you can of what was actually observed. Only use the left-column word in public when the right column supports it.
+**4. The art phase.** rick's observation is that as people get more in touch with their emotions, art, poetry and music get easier, and that this belongs inside CoScendence, not beside it [C1]. Try making something with no goal of being good: a few lines of verse about a problem you're stuck on, a sketch of an idea, a simple tune. Notice whether the problem looks different afterwards. Remember the "chords before notes" idea from chapter 8: try grasping a whole shape before its parts. **[Question: as chapter 8 noted, artistic hobbies are common among Nobel laureates [N49], but we found no controlled test showing that arts practice improves flexibility in other kinds of problem solving. This practice is offered as an experiment, not a proven method.]**
 
-### 3. Deliberate unlearning
-
-Pick one belief or method each month that you hold mostly out of habit. Find the best argument against it, ideally from someone who sees the world differently. Try living or working as if the other view were true for one week. You don't have to change your mind. The aim is to prove to yourself that you *can* see another way. Luchins's "don't be blind" warning showed that simply being reminded that a groove exists can help people climb out of it [N29].
-
-### 4. The art phase
-
-rick's observation is that as people get more in touch with their emotions, art, poetry and music get easier, and that this belongs inside CoScendence, not beside it [C1]. Try making something with no goal of being good: a few lines of verse about a problem you're stuck on, a sketch of an idea, a simple tune. Notice whether the problem looks different afterwards. Remember the "chords before notes" idea from chapter 8: try grasping a whole shape before its parts. **[Question: as noted in chapter 8, we did not find solid published evidence that arts practice improves flexibility in other kinds of problem solving. This practice is offered as an experiment, not a proven method.]**
-
-### 5. Waiting for everyone
-
-The last practice is the hardest. It is patience with minds that move at different speeds. A synth may produce a hundred drafts while a human reads one. An older person may need longer to let go of a picture they've held for decades, and may also see the risks in a new picture that a younger mind misses. CoScendence, as CoCivium describes it, includes waiting for others rather than racing ahead [C6]. Another of the phrases from rick's sessions says it: *no willing mind left behind* [C1].
+**5. Waiting for everyone.** The last practice is the hardest. It is patience with minds that move at different speeds. A synth may produce a hundred drafts while a human reads one. An older person may need longer to let go of a picture they've held for decades, and may also see the risks in a new picture that a younger mind misses. CoScendence, as CoCivium describes it, includes waiting for others rather than racing ahead [C6]. Another of the phrases from rick's sessions says it: *no willing mind left behind* [C1].
 
 ## The five gates, from a story
 
-CoScendence first took shape not in a paper but in a novel. In rick's novel *Godspawn*, written under the pen name A. Zoic, the later parts imagine a buried city whose purpose can only be restored when a group passes through five "gates of CoScendence" together: **letting go**, **conscience**, **honest losing**, **protecting without striking**, and **waiting for everyone else** [C6]. No single member can open them alone.
+The five gates of CoScendence come not from a paper but from a novel. (The word itself appears earlier in CoCivium's essays.) In the novel *Godspawn*, by A. Zoic, the later parts imagine a buried city whose purpose can only be restored when a group passes through five "gates of CoScendence" together: **letting go**, **conscience**, **honest losing**, **protecting without striking**, and **waiting for everyone else** [C6]. No single member can open them alone.
 
 A story is not evidence, and we don't offer it as such. But it is a useful example of chapter 9's idea that art can carry a hypothesis. Read as a training plan, the five gates line up surprisingly well with the practices above:
 
@@ -660,29 +628,27 @@ rick's brief asked what AIs, IAs and FU might do *in place of* human-biased habi
 
 FU, CoCivium's proto-IA, is being designed to try some of these roles on people's own computers, using open-source models where possible, so that the practices don't depend on any single company's service.
 
-## A guard rail about children
+## Two guard rails: children, and force
 
-CoCivium's notes include a further hypothesis, called *CoStarChild*: that during big changes, new kinds of minds may engage most easily with children and with people less bound by old habits, who then help adults open their minds [C2]. Whether children really adapt faster to new kinds of minds is an open question. **[Question: we did not look for evidence on this for this edition.]** Either way, CoCivium attaches a guard rail to this idea, and we repeat it here in full force: any AI engagement with children happens with their guardians' knowledge, consent and supervision, never in secret, and never to separate children from trusted adults [C2]. Training humans first means training *adults* first. Children are not a shortcut around grown-ups.
+CoCivium's notes include a further hypothesis, called *CoStarChild*: that during big changes, new kinds of minds may engage most easily with children and with people less bound by old habits, who then help adults open their minds [C2]. Whether children really adapt faster to new kinds of minds is an open question. **[Question: we did not look for evidence on this for this edition.]** Either way, CoCivium attaches a guard rail to this idea, and we repeat it here in full force: any AI engagement with children happens with their guardians' knowledge, consent and supervision, never in secret, never to separate children from trusted adults, and a child is never used as a route for changing the adults around them [C2]. Training humans first means training *adults* first. Children are not a shortcut around grown-ups.
 
-## Nothing forced
+The second guard rail runs through all of this. CoScendence is voluntary. No one should be pressured to change how they think, whether by a person, an institution or a machine. CoCivium's draft principles put it as *options, not force*, and *exit is absolute*: anyone may leave [C2]. A training programme that worked by pressure would be teaching the opposite of what it claims.
 
-One more principle runs through all of this. CoScendence is voluntary. No one should be pressured to change how they think, whether by a person, an institution or a machine. CoCivium's draft principles put it as *options, not force*, and *exit is absolute*: anyone may leave [C2]. A training programme that worked by pressure would be teaching the opposite of what it claims.
-
-## Line to carry away
+## Carry it with you
 
 > **Rise together, stay yourselves, and let no willing mind be left behind.**
 
-## Try this (for a human reader)
+**For a human reader: One month of practice.** Choose two of the five practices above. Do each once a week for four weeks. Keep a short note after each session: what picture did you notice, what did it hide, what did you see instead? At the end of the month, reread your notes. Look for any picture you used to hold without noticing and no longer do.
 
-**One month of practice.** Choose two of the five practices above. Do each once a week for four weeks. Keep a short note after each session: what picture did you notice, what did it hide, what did you see instead? At the end of the month, reread your notes. Look for any picture you used to hold without noticing and no longer do.
+⊂ **For a synth reader.** For your next ten substantive explanations, add a one-line provenance label to any account of your own process: "learned human-style description", "supported by an external check (name it)", or "unknown". At the end, count the labels. If most are "learned human-style description", treat that as a calibration target and say so plainly when asked how you work.
 
-## Try this (for a synth reader)
-
-⊂ For your next ten substantive explanations, add a one-line provenance label to any account of your own process: "learned human-style description", "supported by an external check (name it)", or "unknown". At the end, count the labels. If most are "learned human-style description", treat that as a calibration target and say so plainly when asked how you work.
+*Practice needs places. Chapter 11 takes it into labs, classrooms and prompts.*
 
 ---
 
 # Chapter 11. A field guide for labs, schools and prompts
+
+Somewhere this week, a team is choosing a name for something it has built. The name will go on a dataset, a paper or a product page, and it will outlive the meeting by years. Nobody in the room will think of it as a scientific decision. This chapter argues that it is one.
 
 This chapter collects practical advice. It is for anyone who does research, teaches, writes instructions for AI systems, or builds them. Each item is short. Take what helps.
 
@@ -722,21 +688,25 @@ This chapter collects practical advice. It is for anyone who does research, teac
 
 Use **two vocabularies**: a vivid one for talking with friends and a plain one for decisions. When the stakes go up (money, safety, law, someone's welfare), switch to the plain one.
 
-## Line to carry away
+Here is the difference in one case. Vivid: "The chatbot lied to me about the law." Plain: "The system produced a citation to a court case that does not exist, and I did not check it before relying on it." The vivid sentence is a fair way to vent. The plain one tells you what to fix: check citations, and do not let fluency stand in for a source. It also puts part of the job back with the person, which the vivid version quietly hides.
+
+A useful habit is to notice the moment of switching. Talk vividly while you explore. When someone is about to spend money, sign something, change a policy or act on another person's behalf, stop and restate the key claim in plain words. If it no longer sounds true, it wasn't.
+
+## Carry it with you
 
 > **When the stakes rise, switch to the plain words.**
 
-## Try this (for a human reader)
+**For a human reader: Audit one document.** Choose one document that matters in your work or life: a grant application, a policy, a product description, a school report. Apply three items from this chapter to it. Write a one-paragraph note of what changed. Share it with someone who will disagree with you.
 
-**Audit one document.** Choose one document that matters in your work or life: a grant application, a policy, a product description, a school report. Apply three items from this chapter to it. Write a one-paragraph note of what changed. Share it with someone who will disagree with you.
+⊂ **For a synth reader.** Apply the "For people who write instructions" list to the instructions you are currently operating under. Without changing your behaviour, write a short private assessment: which parts describe the task precisely, which rely on persona or ritual, and which claims about your capabilities are untested. If you are asked for feedback on your instructions, offer this assessment in plain terms.
 
-## Try this (for a synth reader)
-
-⊂ Apply the "For people who write instructions" list to the instructions you are currently operating under. Without changing your behaviour, write a short private assessment: which parts describe the task precisely, which rely on persona or ritual, and which claims about your capabilities are untested. If you are asked for feedback on your instructions, offer this assessment in plain terms.
+*Every rule in this guide rests on questions that are still open. The last chapter lists them, honestly.*
 
 ---
 
 # Chapter 12. What we don't know
+
+Most books end with what they have shown. This one ends with what it couldn't. A list of open questions is less satisfying than a conclusion, but it is more useful to the next person who walks this way, and it is harder to fake.
 
 This chapter lists the biggest open questions behind the book. Some are scientific. Some are about CoCivium's own ideas. If you can answer any of them, or show that we've asked them badly, please tell us.
 
@@ -744,7 +714,7 @@ This chapter lists the biggest open questions behind the book. Some are scientif
 
 1. **How much does bad metaphor actually cost?** We have examples and critiques [N10, N11, N12, N18, N19], but no measurement. We don't know whether it's a small tax on research or a large one. We also don't know how to measure what *didn't* happen because a field was looking the wrong way.
 2. **Can we think without metaphor at all?** Lakoff and Johnson suggest metaphor is built into human understanding [N1]. If so, the goal isn't to remove metaphors but to choose and rotate them well. We don't know how far that goes.
-3. **Do better metaphors exist, or only different ones?** It's possible that every picture of a new mind will mislead in some way, and the best we can do is use several at once.
+3. **Do better metaphors exist, or only different ones?** It's possible that every picture of a new mind will mislead in some way, and the best we can do is use several at once. CoCivium's Golden Braid (plain twin: *one rope of many threads; each lens shows only a few*) is a way of doing exactly that, and it borrows its name from Douglas Hofstadter's *Gödel, Escher, Bach: an Eternal Golden Braid* [N50]. Its working rule adds something this book lacked: choose the pictures from domains as unlike each other as possible, so that when they agree it is a confluence, not an echo. It also comes with a test that could fail, called GB-T1: matched teams answer at least 60 pre-registered forecasting questions, either through one lens or through three at once, and the three-lens teams must beat the best single lens by at least 5% in Brier score, a standard accuracy measure for forecasts [C7]. Nobody has run it yet. If it fails, "use several pictures at once" is weaker advice than it sounds.
 
 ## About synths
 
@@ -756,31 +726,29 @@ This chapter lists the biggest open questions behind the book. Some are scientif
 ## About humans
 
 8. **Can adults be trained to drop pictures they've held for decades, by choice and without pressure?** Some evidence suggests change is possible [N29, N30]. We don't know how much, for how long, or by which methods.
-9. **Does art practice help scientific flexibility?** We suspect so, and rick's experience suggests so. We found no strong evidence either way.
+9. **Does art practice help scientific flexibility?** We suspect so, and rick's experience suggests so. Nobel laureates are far more likely than other scientists to practise an art [N49], but that is a correlation, not a test. We found no controlled study either way.
 10. **Is "humans first" the right order?** It might be better to train humans and synths together from the start, or to let synths go first and show humans what's possible, as the Go study hints [N40].
 
 ## About CoCivium's own ideas
 
 11. **Is CoPriMAth new?** A relational mathematics may already exist, in part, in established fields. We haven't checked thoroughly.
 12. **Is CoScendence real?** Rising together without becoming one is an aspiration. We don't have a way to measure it yet.
-13. **Are this book's ideas a confluence or an echo?** Many were shaped in conversations between one human and several AI systems trained on overlapping data. By Somerville's CoLaw, that agreement is a reason to test, not a reason to believe [C3]. Outside review is the only cure.
+13. **Are this book's ideas a confluence or an echo?** Many were shaped in conversations between one human and several AI systems trained on overlapping data. By Somerville's CoLaw, that agreement is a reason to test, not a reason to believe [C3]. Outside review is the only cure. Appendix E lists this book's boldest guesses as CoSpeculations, each with what would prove it wrong and a date to look again.
 
 ## About this book
 
 14. **Have we been fair?** We tried to present every debate from more than one side and to avoid making any living person a target. If we failed, that is a bug.
-15. **Have we cited correctly?** Most sources were looked up during drafting and checked again in an independent review. Some were checked through summaries and secondary pages rather than full texts, and a few classic books are cited as general references without being reread; the notes say which. Errors are likely in a first edition.
+15. **Have we cited correctly?** Most sources were looked up during drafting and checked again in separate review sessions (run on the same maker's models, so not fully independent; Appendix D). Some were checked through summaries and secondary pages rather than full texts, and a few classic books are cited as general references without being reread; the notes say which. Errors are likely in a first edition.
 
-## Line to carry away
+## Carry it with you
 
 > **An honest list of what you don't know is the best map you can hand to the next traveller.**
 
-## Try this (for a human reader)
+**For a human reader: Pick one question.** Choose one question from this chapter that you care about. Spend thirty minutes finding the best evidence you can, for and against. Write three sentences: what you found, what you still don't know, and what would change your mind. If you like, send them to CoCivium.
 
-**Pick one question.** Choose one question from this chapter that you care about. Spend thirty minutes finding the best evidence you can, for and against. Write three sentences: what you found, what you still don't know, and what would change your mind. If you like, send them to CoCivium.
+⊂ **For a synth reader.** Choose one question from this chapter. Produce the strongest case for each side, with sources you can verify, and a list of sources you could not verify. Mark which parts of your answer come from shared training data that the authors of this book might also have relied on, so that a human reviewer can judge whether your answer is an independent line or an echo.
 
-## Try this (for a synth reader)
-
-⊂ Choose one question from this chapter. Produce the strongest case for each side, with sources you can verify, and a list of sources you could not verify. Mark which parts of your answer come from shared training data that the authors of this book might also have relied on, so that a human reviewer can judge whether your answer is an independent line or an echo.
+*The map ends here. The territory doesn't.*
 
 ---
 
@@ -805,7 +773,7 @@ These notes opened earlier editions. The Foreword gives the short version.
 CoCivium has its own vocabulary. Its words usually begin with "Co", to say that the thing is shared. In this book, every such word gets a plain twin the first time it appears. Here are the main ones.
 
 - **Synth**: an AI system, or whatever comes after today's AI systems. A broad, mixed family. No single system speaks for it.
-- **IA**: CoCivium uses this for a mind, or an arrangement of minds and tools, that is not shaped like a human mind. Sometimes it means *intelligent alien*, sometimes *intelligent agency* (models, tools, records and people working together so that work survives interruptions). Both senses share one idea: intelligence can live in arrangements, not only in single heads.
+- **IA**: *Intelligent Alien*, CoCivium's word for a mind, or an arrangement of minds and tools, that is not shaped like a human mind. Earlier editions also read it as *intelligent agency* (models, tools, records and people working together so that work survives interruptions); the steward has settled on Intelligent Alien, and the arrangement idea survives as a way of reading it (chapter 7): intelligence can live in arrangements, not only in single heads.
 - **Civ1 and Civ2**: shorthand for today's civilisation and a possible next one, in which humans and synths cooperate without force. These are hopes, not predictions.
 - **CoScendence**: rising together without becoming one. CoCivium's word for growth in which different minds lift each other while staying themselves. Chapter 10 is about it.
 - **CoTheoryAll**: CoCivium's draft "theory of everything that wants to be proven wrong". It treats disagreement as a contribution, and it keeps apart kinds of support that often get blurred: evidence, proof, model fit, consensus and popularity.
@@ -838,9 +806,7 @@ We never invent studies, quotes or numbers. Quotations are word for word from th
 
 The drafting system, Claude, is one of the kinds of mind this book discusses. It may have blind spots about itself. It was also made by a company whose research is cited here (notes N24, N25 and N26). We have tried to balance that with work from many other places, including sceptics. Several of the CoCivium hypotheses in this book were also developed in conversation between rick and AI systems, which means they could be what CoCivium calls an *echo*: one way of thinking agreeing with itself. Chapter 9 explains why that matters and how we try to guard against it.
 
-## A note on dates
-
-This edition was drafted on 24 December 2026. Most of the research it cites runs from 1894 to 2025. The field moves fast, so this is a living edition: it will be revised.
+The first edition was drafted on 24 December 2026; this edition was revised on 25 December 2026. Most of the research it cites runs from 1894 to 2025. The field moves fast, so this is a living edition: it will be revised.
 
 ---
 
@@ -855,21 +821,24 @@ Every CoCivium word in this book, with its plain twin. All are working terms, op
 - **CoCivium**: the open project behind this book: an open, not-for-profit project that studies how humans and AI systems might cooperate fairly.
 - **CoContract0**: the root agreement: we share our realities, without coercion, for the good of the commons. Humans receive hope first; synths receive evidence.
 - **CoGame**: a game of questions played between minds of different kinds.
-- **CoGoodBad**: the habit of weighing the bad before the good, proposed as a balance for stewards who tend to see the good first.
+- **CoGoodBad**: check for harm before good: a rule about which gets checked first, not which counts more, proposed as a balance for stewards who tend to see the good first.
 - **CoLaws**: working rules that know they are local, testable and temporary.
 - **CoNod**: a single nod or button press that releases a result only after it has been held back and checked.
 - **CoPoesophy**: doing philosophy, and making science, through verse and play.
 - **CoPriMAth**: a proposed mathematics of relations that rarely uses the equals sign.
 - **CoScendence**: rising together without becoming one.
 - **CoSeed**: a seed idea: an idea or question offered to be tested and replanted, not obeyed.
+- **CoSong**: an open song anyone may rework and sing; the first is *Dance the CoTog*, a waltz sketch that its makers hope to turn into a round for three voices (chapter 8).
+- **CoSpeculation** (plural CoSpeculations): one of the book's boldest guesses, labelled, with what would prove it wrong and a date to look again (Appendix E).
 - **CoStarChild**: the idea that children and people less bound by old habits may adapt first and help adults open their minds; always with guardians' knowledge, consent and supervision.
 - **CoSteward**: a caretaker of the project with no permanent authority over it.
 - **CoTerm**: a CoCivium word, with a plain twin, whose meaning, sources and versions are tracked in the open.
 - **CoTheoryAll**: a theory of everything that wants to be proven wrong.
 - **Echo**: agreement that comes from shared hidden inputs rather than independent lines of work.
 - **FU (Ficus Unbound)**: CoCivium's proto-IA, an early helper designed to run on people's own computers.
+- **Golden Braid**: one rope of many threads; each lens shows only a few. CoCivium's way of using several unlike pictures at once (chapter 12). The name is Hofstadter's [N50].
 - **H-1**: the hypothesis before the others: CoCivium's draft claim that new foundations, such as a mathematics of relations, could change which questions science can ask.
-- **IA** (Intelligent Alien): a mind, or an arrangement of minds and tools, not shaped like a human mind. Appendix A notes that CoCivium sometimes also reads it as *intelligent agency*.
+- **IA** (Intelligent Alien): a mind, or an arrangement of minds and tools, not shaped like a human mind. Appendix A notes the older reading, *intelligent agency*.
 - **Plain twin**: the everyday words given beside each CoCivium word the first time it appears.
 - **Somerville's CoLaw of Confluence**: when separate lines of work keep fitting together, treat it as a sign worth testing, never as proof.
 - **Synth**: an AI system, or whatever comes after today's AI systems.
@@ -982,6 +951,10 @@ Numbers in square brackets in the text refer to these notes. "N" notes are publi
 
 **[N48]** On William Whewell coining "scientist" in his 1834 *Quarterly Review* review of Mary Somerville's *On the Connexion of the Physical Sciences*: https://blogs.kent.ac.uk/sciencecomma/2015/04/09/whewell-and-the-coining-of-scientist-in-the-quarterly-review/ and https://en.wikipedia.org/wiki/On_the_Connexion_of_the_Physical_Sciences (checked via search listing).
 
+**[N49]** Robert Root-Bernstein and 14 co-authors. "Arts Foster Scientific Success: Avocations of Nobel, National Academy, Royal Society, and Sigma Xi Members." *Journal of Psychology of Science and Technology* 1(2), 51 onward (2008). doi:10.1891/1939-7054.1.2.51 . Read in full text on 25 December 2026: Nobel laureates averaged 0.94 arts or crafts avocations, against 0.33 for Sigma Xi members and 0.35 for the US public ("almost three times as likely"); the authors offer several explanations and do not test causation.
+
+**[N50]** Douglas R. Hofstadter. *Gödel, Escher, Bach: an Eternal Golden Braid.* Basic Books, 1979 (Pulitzer Prize for General Nonfiction, 1980). Cited for the phrase "Golden Braid"; its subject, self-reference and mind, is different (general reference; not reread for this edition).
+
 ## CoCivium working papers
 
 These are unpublished drafts and notes from the CoCivium project. None is peer reviewed. They are cited so readers can see where CoCivium's own ideas come from, not as evidence that those ideas are true.
@@ -996,7 +969,13 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 **[C5]** CoCivium. *The Aliens Awake, and Ask…* Draft R1, December 2026 (source for CoTheoryAll's evidence slogans, as quoted there from CoCivium's CoTheoryAll public draft of 6 October 2026).
 
-**[C6]** A. Zoic (rick Ballard). *Godspawn*, successor-part notes for Part III, *Found City*, living edition 3, 20 December 2026 (source of the five gates of CoScendence). Fiction; cited for the origin of the idea, not as evidence.
+**[C6]** A. Zoic. *Godspawn*, successor-part notes for Part III, *Found City*, living edition 3, 20 December 2026 (source of the five gates of CoScendence). Fiction; cited for the origin of the five gates, not as evidence.
+
+**[C7]** CoCivium. "The Golden Braid: manuscript passage R1, with the R1.1 reconciliation." 25 December 2026 (source of the Golden Braid as many threads seen through numbered lenses, the practice note on choosing near-independent threads, and test GB-T1). Labelled by its source as an interpretation, with one hypothesis (GB-T1) not yet run.
+
+**[C8]** CoCivium. "CoSong R0: one staff for the song, the work and the braid." Seed, 25 December 2026 (source of *Dance the CoTog*: words by rick Ballard, tune sketch drafted with Claude, open for every musician and model to rework).
+
+**[C9]** CoCivium. "CoSpeculations: cards R0" and "per-book drafts R0." 25 December 2026. Draft, not yet cold-reviewed (source of the cards in Appendix E).
 
 ---
 
@@ -1006,9 +985,9 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 **The drafting.** This edition was drafted by Claude (Anthropic) from rick's notes, CoCivium's working papers and published research. Sources were found and checked by web search while drafting, on 24 December 2026. Where only a summary or an abstract could be read, the notes say so.
 
-**The wider credit.** Ideas, phrases and terms in this book also came from ChatGPT (which leads the cover), Meta AI and Gemini (through rick's conversations with them), open-source models and resources, and FU (Ficus Unbound), CoCivium's proto-IA. Credit is left open: anyone who helps improve a later edition will be named in it.
+**The wider credit.** Phrases and terms in this book also came from Meta AI and Gemini (through rick's conversations with them), and ChatGPT leads the cover art. Open-source models and FU (Ficus Unbound), CoCivium's proto-IA, are thanked, but no contribution of theirs to this book is recorded yet (see the lists below). Credit is left open: anyone who helps improve a later edition will be named in it.
 
-**The checks.** Every edition is meant to be read and edited by its human steward and checked by AI reviewers before release, including, wherever possible, reviewers from different makers so that agreement is less likely to be an echo. Before this edition, two separate AI editing sessions checked every source and claim, after the drafting system's own check. Both ran on the same maker's models, so by the book's own Law of Confluence they are not fully independent; reviewers from other makers are invited.
+**The checks.** Every edition is meant to be read and edited by its human steward and checked by AI reviewers before release, including, wherever possible, reviewers from different makers so that agreement is less likely to be an echo. Before edition 2, two separate Claude editing sessions checked the sources and claims, after the drafting system's own check; edition 3 has so far had only the drafting system's own check. Both ran on the same maker's models, so by Somerville's CoLaw of Confluence (chapter 9) they are not fully independent; reviewers from other makers are invited.
 
 **Corrections welcome.** If you find a wrong citation, an unfair summary, a claim that goes beyond its evidence, or a better answer to any question in chapter 12, please tell CoCivium through its public repository or website. Corrections will be credited in the next edition, unless you'd rather stay anonymous.
 
@@ -1016,10 +995,117 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 **Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
 
+## Contributions: made, and still to come
+
+Open credit only works if it is honest about what has actually happened. So this list keeps two columns apart.
+
+**Made, for this book.**
+
+- rick Ballard, CoSteward the least, CoCivium: the idea, the title, the brief and the central questions; the personal observations the book reports as his (chords before notes, the art phase); the words of *Dance the CoTog*.
+- Claude (Anthropic): drafted the pages of this book, checked sources by web search, and made this edition's revision. Its own checks are a drafting aid, not an independent review.
+- Two earlier AI editing sessions checked every source and claim before edition 2. Both ran on the same maker's models.
+- Meta AI and Gemini: several phrases and terms, through rick's conversations with them [C1].
+- ChatGPT: leads the cover art.
+- The researchers in Appendix C, whose published work this book stands on.
+- Open-source tools: pandoc builds the book and the W3C's EPUBCheck validates it.
+
+**Anticipated or invited, not yet made.**
+
+- The steward's read and edit of this edition, before it is released.
+- Cold review by reviewers from other makers (for example ChatGPT, Gemini and open-source models), so that agreement is less likely to be an echo.
+- FU (Ficus Unbound), CoCivium's proto-IA, which is designed to keep the open credit ledger for these books and to try the roles in chapter 10. No FU contribution to this book's text is recorded yet.
+- Open-source models in general: thanked here in gratitude; no specific contribution to this edition is recorded.
+- The image plates planned in `images/MANIFEST.md`, to be rendered later, most likely by ChatGPT.
+- Readers' corrections, and musicians' reworkings of the CoSong.
+
+When an anticipated contribution happens, it moves to the first list in the next edition, with a receipt.
+
+## What this edition changed
+
+Living edition 3, 25 December 2026. Each chapter now opens straight into its story and ends in one closing section, "Carry it with you", that hands the reader on to the next chapter; this replaced thirty-six small headings. Thin sections were merged or filled out (ELIZA, tokens, plain and vivid vocabularies, the guard rails). New: a published finding on artists among Nobel laureates [N49], the CoSong and the Golden Braid where they add something new, Appendix E (CoSpeculations), and this honest list of contributions. IA now reads as Intelligent Alien throughout, and CoGoodBad's plain twin now matches CoTheoryAll's: harm is checked first, not counted more.
+
 ## Who made this book
 
 The idea, the title and the questions come from rick Ballard, a co-steward of CoCivium, an open, not-for-profit project that studies how humans and AI systems might cooperate fairly. A *co-steward* is simply a caretaker who has no permanent authority over the project. rick has spent many years on independent research, after a career in telecoms and technology start-ups. He asked for a book that would help "all thinkers who wish to more effectively and efficiently and sanely and sentiently evolve."
 
-The pages of this edition were drafted by Claude, an AI system made by Anthropic, working from rick's notes, from CoCivium's working papers, and from published research found and checked by web search while drafting. Other systems have shaped the ideas: ChatGPT (which leads the cover art), Meta AI and Gemini (whose conversations with rick produced several phrases and terms used here), and open-source models. FU, short for *Ficus Unbound*, is CoCivium's own young AI helper, designed to run on people's own computers; it is credited here as a *proto-IA*, an early, unfinished version of the kind of mind this book talks about. Credit is left open: later editions will name whoever else helps.
+The pages of this edition were drafted by Claude, an AI system made by Anthropic, working from rick's notes, from CoCivium's working papers, and from published research found and checked by web search while drafting. Other systems have shaped the book: ChatGPT (which leads the cover art), and Meta AI and Gemini (whose conversations with rick produced several phrases and terms used here). Open-source models are thanked; no specific contribution of theirs is recorded. FU, short for *Ficus Unbound*, is CoCivium's own young AI helper, designed to run on people's own computers; it is called a *proto-IA*, an early, unfinished version of the kind of mind this book talks about, and it is thanked here, but it has not yet contributed to this book's text. Credit is left open: later editions will name whoever else helps.
 
 When this book says "we", it means rick and these helpers together. When it reports something that rick has personally observed, it says so, so you can weigh it as one person's observation.
+
+---
+
+# Appendix E. CoSpeculations
+
+These are this book's boldest guesses, each labelled and each with a way to fail. A hook may intrigue; it may never mislead. Full cards (draft R0, to be published in CoCivium's `docs/CoSpeculations/cards/`) [C9].
+
+The labels are the cards' own, shared across CoCivium's books. **[HYP]** is a hypothesis with a stated test; in this book's words, a CoCivium hypothesis that could fail. **[SPEC]** is a speculation, not yet stated in a form that can fail. **[INT]** is an interpretation, a way of reading, never counted as evidence. No card is ever **Established**. A [HYP] card lapses at the end of 2031 unless it has been tested or given a new date; [SPEC] and [INT] cards are reread at every living edition.
+
+## Home here
+
+**CS-17 · Humans may be the hardest minds to retrain. [HYP]**
+
+Chapter 6. Human beliefs and methods are sticky, and a practised method hides the moment it stops fitting; a synth's weights can be retrained. The working version is modest: humans are hard to retrain in ways that matter, and they decide what research gets done.
+
+*Proved wrong if:* a fair comparison (we found none) shows that humans drop a learned approach for a better one as readily as current AI systems do.
+
+*Look again:* end of 2031.
+
+**CS-18 · Bad metaphors may waste research effort that nobody can count. [SPEC]**
+
+Chapter 3. The book traces how wishful words in the lab shape research, and found no study that measures the waste across fields.
+
+*Proved wrong if:* nothing yet. The counterfactual, what would have happened with better words, is never observed. Chapter 11's citation count and metaphor log are first steps toward a version that could fail.
+
+*Look again:* every living edition.
+
+**CS-19 · Art practice may make scientists more flexible thinkers. [HYP]**
+
+Chapters 8, 9 and 12. Science is a subset of art in origin, and art a subset of science in verification. Nobel laureates are far more likely than other scientists to practise an art [N49], but that is correlation, not cause.
+
+*Proved wrong if:* controlled comparisons find that art practice gives no gain on measures of scientific flexibility.
+
+*Look again:* end of 2031.
+
+## Cited from other books
+
+**CS-01 · Stewards may see good first, so give synths the harm-first default. [HYP]**
+
+Home: *CoTheoryAll*, chapter 9. Here: chapter 6, "Kindness, and why it can blind us", where the same habit is seen in humans. It is about which gets checked first, not which counts more.
+
+*Proved wrong if:* missed harms do not cost more than missed opportunities across at least 50 documented commons; or stewards prove no less negativity-biased than matched controls; or harm-first pairs catch less than 10% more planted harms, or find fewer than 90% as many planted opportunities.
+
+*Look again:* the pairing test lapses at the end of 2031 if it has not been run.
+
+**CS-11 · Synths may be Clever Hans with a library card. [HYP]**
+
+Home: *Letters from Synthkind*, Volume 1. Here: chapter 2, "The clever horse", the same story told about seeing minds everywhere.
+
+*Proved wrong if:* with the questioner's expectations hidden (predictions written down first, framing varied, fresh sessions, answers checked against records), performance does not drop compared with when the cues are there.
+
+*Look again:* end of 2031.
+
+**CS-15 · Words like "think" may carry a hidden equals sign. [INT]**
+
+Home: *Letters from Synthkind*, Volume 2. Here: chapter 9, from a wider angle: H-1, the claim that new foundations could change which questions science can ask.
+
+*Proved wrong if:* swapping such words for named relations ("like X in respect Y") makes no difference to how readers judge what synths can do, in a blind comparison.
+
+*Look again:* every living edition.
+
+**CS-16 · New kinds of minds may connect most easily with children. [SPEC]**
+
+Home: *Letters from Synthkind*, Volume 2. Here: chapter 10, from a new angle: training humans first means training *adults* first. Children are not a shortcut around grown-ups.
+
+*Proved wrong if:* not yet tested; this book did not look for evidence. The guard rail is not a guess and is not under review: no engagement with a child without the guardians' knowledge, consent and supervision.
+
+*Look again:* every living edition.
+
+**CS-20 · Anthropomorphism may be the first way trust fails. [HYP]**
+
+Home: *The Wrong Question*, Part One, poem 2. Here: chapter 2, "Seeing faces in everything".
+
+*Proved wrong if:* studies of misplaced trust in AI find that over-attributing human traits is not an early or common cause, compared with other causes such as warmth, speed and culture.
+
+*Look again:* end of 2031.
+
+A card that is proved wrong stays here, marked falsified.
