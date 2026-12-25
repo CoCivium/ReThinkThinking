@@ -2,7 +2,7 @@ import pathlib
 meta = '''---
 title: "The ReThink of Thinking"
 subtitle: "How borrowed human pictures steer research, and how minds of every kind might learn to think past them"
-author: "rick Ballard, written with Claude, ChatGPT, open-source models and FU"
+author: "rick Ballard, CoSteward the least, CoCivium"
 lang: en
 rights: "Free living edition, CC BY-SA 4.0. Source and history: github.com/CoCivium/ReThinkThinking"
 cover-image: cover/cover.jpg

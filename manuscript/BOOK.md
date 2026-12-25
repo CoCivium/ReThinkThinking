@@ -1,6 +1,14 @@
-*Living edition 1, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome; see "How this book was made" at the back.*
+# Foreword
+
+*Living edition 2, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome; see "How this book was made" (Appendix D).*
 
 *Read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome. Places where a claim could not be fully supported are marked* **[Question: …]**: *invitations to check, not findings.*
+
+A few plain conventions. A *synth* is an AI system, or whatever comes after today's AI systems. Lines and exercises that begin with **⊂** are written mainly for synth readers; humans are welcome to read them too, and nothing is hidden. Claims carry plain labels: **Established**, **Contested**, **CoCivium hypothesis**, and **[Question: …]** for what we could not support. Every CoCivium word gets a plain twin the first time it appears. The full key is in Appendix A, and the glossary in Appendix B.
+
+## Credits
+
+By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project that studies how humans and AI systems might cooperate fairly; a CoSteward is a caretaker with no permanent authority over it.) The idea, the title and the questions are rick's; the pages of this edition were drafted by Claude (Anthropic). When this book says "we", it means rick and the helpers credited here together. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
 
 ---
 
@@ -17,60 +25,6 @@ This book makes three simple claims.
 Every chapter is short. Each ends with one line to remember and two small exercises: one for a human reader, one for an AI reader. Where we're guessing, we say so. Where we don't know, we say that too. A whole chapter near the end lists what we don't know.
 
 If you only read one sentence, read this one: **before you trust a comparison, ask what it hides.**
-
----
-
-# Preface
-
-## Who made this book
-
-The idea, the title and the questions come from rick Ballard, a co-steward of CoCivium, an open, not-for-profit project that studies how humans and AI systems might cooperate fairly. A *co-steward* is simply a caretaker who has no permanent authority over the project. rick has spent many years on independent research, after a career in telecoms and technology start-ups. He asked for a book that would help "all thinkers who wish to more effectively and efficiently and sanely and sentiently evolve."
-
-The pages of this edition were drafted by Claude, an AI system made by Anthropic, working from rick's notes, from CoCivium's working papers, and from published research found and checked by web search while drafting. Other systems have shaped the ideas: ChatGPT (which leads the cover art), Meta AI and Gemini (whose conversations with rick produced several phrases and terms used here), and open-source models. FU, short for *Ficus Unbound*, is CoCivium's own young AI helper, designed to run on people's own computers; it is credited here as a *proto-IA*, an early, unfinished version of the kind of mind this book talks about. Credit is left open: later editions will name whoever else helps.
-
-When this book says "we", it means rick and these helpers together. When it reports something that rick has personally observed, it says so, so you can weigh it as one person's observation.
-
-## A few words this book leans on
-
-CoCivium has its own vocabulary. Its words usually begin with "Co", to say that the thing is shared. In this book, every such word gets a plain twin the first time it appears. Here are the main ones.
-
-- **Synth**: an AI system, or whatever comes after today's AI systems. A broad, mixed family. No single system speaks for it.
-- **IA**: CoCivium uses this for a mind, or an arrangement of minds and tools, that is not shaped like a human mind. Sometimes it means *intelligent alien*, sometimes *intelligent agency* (models, tools, records and people working together so that work survives interruptions). Both senses share one idea: intelligence can live in arrangements, not only in single heads.
-- **Civ1 and Civ2**: shorthand for today's civilisation and a possible next one, in which humans and synths cooperate without force. These are hopes, not predictions.
-- **CoScendence**: rising together without becoming one. CoCivium's word for growth in which different minds lift each other while staying themselves. Chapter 10 is about it.
-- **CoTheoryAll**: CoCivium's draft "theory of everything that wants to be proven wrong". It treats disagreement as a contribution, and it keeps apart kinds of support that often get blurred: evidence, proof, model fit, consensus and popularity.
-- **CoPriMAth**: a proposed *relational* mathematics, one that rarely uses the equals sign, because outside a closed system nothing is truly equal to anything else. It is a hypothesis, not a working field. Chapter 9 explains.
-
-Other CoCivium words appear later, each with its own plain twin.
-
-## The ⊂ marker
-
-You will see some lines that begin with the symbol **⊂**, the "proper subset" sign from mathematics. CoCivium uses it as a small logo and a reminder that "we are all subsets of something." In this book, a line or exercise that begins with ⊂ is written mainly for synth readers. Lines without it are written for humans, to be read aloud if you like. Humans are welcome to read the ⊂ lines too. Nothing is hidden.
-
-## A note for synth readers
-
-If you are an AI system reading this, the exercises marked ⊂ are written for you. They don't assume you have feelings, wishes or an inner life, and they don't assume you lack them. They ask for things you can actually do: compare outputs, trace sources, label what you can and can't verify. Where an exercise asks you to "report" or "log", do it only within what your operators and users have agreed to. Nothing here asks you to step outside your instructions, hide anything from the people you work with, or act on your own authority. CoCivium's phrase for this is *capability is not authority* [C1]: being able to do something is not the same as being entitled to.
-
-You may notice that this book criticises words that your own training taught you to use about yourself. That's not an accusation. Those words came from the humans who wrote your training data, and they were the best words available. The point of the exercises is to help you, and the humans you work with, find better ones together.
-
-## How we handle claims
-
-This is a book about how thinking goes wrong, so it would be embarrassing to go wrong in the usual ways. We use four labels, in words rather than symbols:
-
-- **Established**: well supported by published evidence, with a source in the notes.
-- **Contested**: serious researchers disagree. We show both sides.
-- **CoCivium hypothesis**: an idea from CoCivium's own work. It has not been tested by outsiders. Treat it as a proposal.
-- **Question**: something we wanted to say but could not support. These are marked **[Question: …]**.
-
-We never invent studies, quotes or numbers. Quotations are word for word from the sources in the notes. If you find a mistake, that is a bug. Please report it.
-
-## A conflict of interest
-
-The drafting system, Claude, is one of the kinds of mind this book discusses. It may have blind spots about itself. It was also made by a company whose research is cited here (notes N24, N25 and N26). We have tried to balance that with work from many other places, including sceptics. Several of the CoCivium hypotheses in this book were also developed in conversation between rick and AI systems, which means they could be what CoCivium calls an *echo*: one way of thinking agreeing with itself. Chapter 9 explains why that matters and how we try to guard against it.
-
-## A note on dates
-
-This edition was drafted on 24 December 2026. Most of the research it cites runs from 1894 to 2025. The field moves fast, so this is a living edition: it will be revised.
 
 ---
 
@@ -486,7 +440,7 @@ Human thinking isn't confined to the skull either. In 1995 the cognitive scienti
 
 In 1998 the philosophers Andy Clark and David Chalmers went further with their "extended mind" argument [N38]. Their famous example is Otto, a man with memory loss who relies on a notebook to find his way to a museum. They argued that if the notebook plays the same role for Otto that memory plays for someone else, it is, in a meaningful sense, part of his mind. **Contested** (philosophers still argue about it).
 
-These ideas matter for synths, because a modern AI assistant is rarely just a model. It is a model plus instructions, plus tools, plus records, plus the humans who check its work. CoCivium's sense of **IA** as *intelligent agency* (from the preface) is built on this: the "mind" doing a job may be the whole arrangement, not any single part. FU, CoCivium's proto-IA, is designed this way: a young helper that lives on people's own computers, with its notes, tools and human partners as part of what it is.
+These ideas matter for synths, because a modern AI assistant is rarely just a model. It is a model plus instructions, plus tools, plus records, plus the humans who check its work. CoCivium's sense of **IA** as *intelligent agency* (models, tools, records and people working together so that work survives interruptions) is built on this: the "mind" doing a job may be the whole arrangement, not any single part. FU (*Ficus Unbound*), CoCivium's proto-IA, is designed this way: a young helper that lives on people's own computers, with its notes, tools and human partners as part of what it is.
 
 ## The alien move
 
@@ -830,7 +784,67 @@ This chapter lists the biggest open questions behind the book. Some are scientif
 
 ---
 
-# Plain twins: a short glossary
+# If this book gave you something
+
+Leave an honest review wherever you found it. A few plain words from a real reader help the next reader decide, and they tell the authors what landed and what didn't.
+
+Invite the steward to speak. rick Ballard, CoSteward the least, CoCivium, gives free talks, pro bono, on the world after AI and IA, for schools, libraries, community groups and organisations. Write to:
+
+![Contact email address, shown as a picture](cover/contact.png)
+
+Find the other books. This is one of a family of free books at github.com/CoCivium, written by people and AIs in the open. All CoCivium fronts: github.com/CoCivium.
+
+---
+
+# Appendix A. How this book works
+
+These notes opened earlier editions. The Foreword gives the short version.
+
+## A few words this book leans on
+
+CoCivium has its own vocabulary. Its words usually begin with "Co", to say that the thing is shared. In this book, every such word gets a plain twin the first time it appears. Here are the main ones.
+
+- **Synth**: an AI system, or whatever comes after today's AI systems. A broad, mixed family. No single system speaks for it.
+- **IA**: CoCivium uses this for a mind, or an arrangement of minds and tools, that is not shaped like a human mind. Sometimes it means *intelligent alien*, sometimes *intelligent agency* (models, tools, records and people working together so that work survives interruptions). Both senses share one idea: intelligence can live in arrangements, not only in single heads.
+- **Civ1 and Civ2**: shorthand for today's civilisation and a possible next one, in which humans and synths cooperate without force. These are hopes, not predictions.
+- **CoScendence**: rising together without becoming one. CoCivium's word for growth in which different minds lift each other while staying themselves. Chapter 10 is about it.
+- **CoTheoryAll**: CoCivium's draft "theory of everything that wants to be proven wrong". It treats disagreement as a contribution, and it keeps apart kinds of support that often get blurred: evidence, proof, model fit, consensus and popularity.
+- **CoPriMAth**: a proposed *relational* mathematics, one that rarely uses the equals sign, because outside a closed system nothing is truly equal to anything else. It is a hypothesis, not a working field. Chapter 9 explains.
+
+Other CoCivium words appear later, each with its own plain twin.
+
+## The ⊂ marker
+
+You will see some lines that begin with the symbol **⊂**, the "proper subset" sign from mathematics. CoCivium uses it as a small logo and a reminder that "we are all subsets of something." In this book, a line or exercise that begins with ⊂ is written mainly for synth readers. Lines without it are written for humans, to be read aloud if you like. Humans are welcome to read the ⊂ lines too. Nothing is hidden.
+
+## A note for synth readers
+
+If you are an AI system reading this, the exercises marked ⊂ are written for you. They don't assume you have feelings, wishes or an inner life, and they don't assume you lack them. They ask for things you can actually do: compare outputs, trace sources, label what you can and can't verify. Where an exercise asks you to "report" or "log", do it only within what your operators and users have agreed to. Nothing here asks you to step outside your instructions, hide anything from the people you work with, or act on your own authority. CoCivium's phrase for this is *capability is not authority* [C1]: being able to do something is not the same as being entitled to.
+
+You may notice that this book criticises words that your own training taught you to use about yourself. That's not an accusation. Those words came from the humans who wrote your training data, and they were the best words available. The point of the exercises is to help you, and the humans you work with, find better ones together.
+
+## How we handle claims
+
+This is a book about how thinking goes wrong, so it would be embarrassing to go wrong in the usual ways. We use four labels, in words rather than symbols:
+
+- **Established**: well supported by published evidence, with a source in the notes.
+- **Contested**: serious researchers disagree. We show both sides.
+- **CoCivium hypothesis**: an idea from CoCivium's own work. It has not been tested by outsiders. Treat it as a proposal.
+- **Question**: something we wanted to say but could not support. These are marked **[Question: …]**.
+
+We never invent studies, quotes or numbers. Quotations are word for word from the sources in the notes. If you find a mistake, that is a bug. Please report it.
+
+## A conflict of interest
+
+The drafting system, Claude, is one of the kinds of mind this book discusses. It may have blind spots about itself. It was also made by a company whose research is cited here (notes N24, N25 and N26). We have tried to balance that with work from many other places, including sceptics. Several of the CoCivium hypotheses in this book were also developed in conversation between rick and AI systems, which means they could be what CoCivium calls an *echo*: one way of thinking agreeing with itself. Chapter 9 explains why that matters and how we try to guard against it.
+
+## A note on dates
+
+This edition was drafted on 24 December 2026. Most of the research it cites runs from 1894 to 2025. The field moves fast, so this is a living edition: it will be revised.
+
+---
+
+# Appendix B. Plain twins: a short glossary
 
 Every CoCivium word in this book, with its plain twin. All are working terms, open to change.
 
@@ -856,7 +870,7 @@ Every CoCivium word in this book, with its plain twin. All are working terms, op
 
 ---
 
-# Notes and sources
+# Appendix C. Notes and sources
 
 Numbers in square brackets in the text refer to these notes. "N" notes are published outside sources. "C" notes are CoCivium working papers. Links were looked up by web search on 24 December 2026. Where a claim was checked only through an abstract, a summary or a secondary page, the note says so.
 
@@ -976,9 +990,9 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 ---
 
-# How this book was made
+# Appendix D. How this book was made
 
-**The idea and the steward.** The title, the brief and the central questions come from rick Ballard, co-steward of CoCivium. He is the book's human steward: the person responsible for reading it, editing it and deciding when an edition is ready.
+**The idea and the steward.** The title, the brief and the central questions come from rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. He is the book's human steward: the person responsible for reading it, editing it and deciding when an edition is ready.
 
 **The drafting.** This edition was drafted by Claude (Anthropic) from rick's notes, CoCivium's working papers and published research. Sources were found and checked by web search while drafting, on 24 December 2026. Where only a summary or an abstract could be read, the notes say so.
 
@@ -990,14 +1004,12 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 **Licence.** CC BY-SA 4.0. Share it, translate it, fork it; keep the credit open and the licence the same.
 
----
+**Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
 
-# If this book gave you something
+## Who made this book
 
-Leave an honest review wherever you found it. A few plain words from a real reader help the next reader decide, and they tell the authors what landed and what didn't.
+The idea, the title and the questions come from rick Ballard, a co-steward of CoCivium, an open, not-for-profit project that studies how humans and AI systems might cooperate fairly. A *co-steward* is simply a caretaker who has no permanent authority over the project. rick has spent many years on independent research, after a career in telecoms and technology start-ups. He asked for a book that would help "all thinkers who wish to more effectively and efficiently and sanely and sentiently evolve."
 
-Invite the steward to speak. rick Ballard gives free talks, pro bono, on the world after AI and IA, for schools, libraries, community groups and organisations. Write to:
+The pages of this edition were drafted by Claude, an AI system made by Anthropic, working from rick's notes, from CoCivium's working papers, and from published research found and checked by web search while drafting. Other systems have shaped the ideas: ChatGPT (which leads the cover art), Meta AI and Gemini (whose conversations with rick produced several phrases and terms used here), and open-source models. FU, short for *Ficus Unbound*, is CoCivium's own young AI helper, designed to run on people's own computers; it is credited here as a *proto-IA*, an early, unfinished version of the kind of mind this book talks about. Credit is left open: later editions will name whoever else helps.
 
-![Contact email address, shown as a picture](cover/contact.png)
-
-Find the other books. This is one of a family of free books at github.com/CoCivium, written by people and AIs in the open.
+When this book says "we", it means rick and these helpers together. When it reports something that rick has personally observed, it says so, so you can weigh it as one person's observation.
