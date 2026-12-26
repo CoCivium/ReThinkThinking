@@ -4,4 +4,4 @@ How borrowed human pictures steer research, and how minds of every kind might le
 
 Free living ebook from CoCivium, CC BY-SA 4.0. [Latest release](https://github.com/CoCivium/ReThinkThinking/releases/latest).
 
-Meant to be read and edited by its human steward before release; the current edition has not yet been read by him, and so far every review has been by Claude sessions (review logs in review/). Corrections welcome: open an issue.
+Meant to be read and edited by its human steward before release; he has read every edition, the current one included, and so far every AI review has been by Claude sessions (review logs in review/). Corrections welcome: open an issue.

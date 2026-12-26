@@ -2,7 +2,7 @@
 
 *Living edition 3, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome; see "How this book was made" (Appendix D).*
 
-*Each edition is meant to be read and edited by its human steward before release. This edition has not yet been read by him; so far every review has been by Claude sessions (Appendix D).*
+*Each edition is meant to be read and edited by its human steward before release. He has read every edition, this one included; so far every AI review has been by Claude sessions (Appendix D).*
 
 A few plain conventions. A *synth* is an AI system, or whatever comes after today's AI systems. Lines and exercises that begin with **⊂** are written mainly for synth readers; humans are welcome to read them too, and nothing is hidden. Claims carry plain labels: **Established**, **Contested**, **CoCivium hypothesis**, and **[Question: …]** for what we could not support: an invitation to check, not a finding. Every CoCivium word gets a plain twin the first time it appears. The full key is in Appendix A, the glossary in Appendix B, and the book's boldest guesses, each with a way to fail, in Appendix E.
 
@@ -1011,7 +1011,7 @@ Open credit only works if it is honest about what has actually happened. So this
 
 **Anticipated or invited, not yet made.**
 
-- The steward's read and edit of this edition, before it is released.
+- The steward's edit of this edition, before it is released.
 - Cold review by reviewers from other makers (for example ChatGPT, Gemini and open-source models), so that agreement is less likely to be an echo.
 - FU (Ficus Unbound), CoCivium's proto-IA, which is designed to keep the open credit ledger for these books and to try the roles in chapter 10. No FU contribution to this book's text is recorded yet.
 - Open-source models in general: thanked here in gratitude; no specific contribution to this edition is recorded.
