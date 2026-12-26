@@ -1,0 +1,725 @@
+{
+  "title": "The ReThink of Thinking",
+  "subtitle": "How borrowed human pictures steer research, and how minds of every kind might learn to think past them",
+  "edition": "Living edition 4, 26 December 2026",
+  "by": "rick Ballard, CoSteward the least, CoCivium",
+  "drafted_by": "Claude (Anthropic), from rick Ballard's notes, CoCivium's working papers and published research",
+  "credit": "open; never one AI as sole author; see Appendix D",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://github.com/CoCivium/ReThinkThinking",
+  "retold_white_papers": [
+    "WP02 Rendered Mathematics (draft 0.1, 26 Dec 2026), chapter 9",
+    "WP10 From Serial Science to CoScience (draft 0.1, 26 Dec 2026), chapter 11"
+  ],
+  "reviews": "All AI reviews so far ran on Claude sessions; see Appendix D, 'Reviewed and read by'. No human or other-maker review yet.",
+  "labels": {
+    "Established": "well supported by published evidence, with a source in the notes",
+    "Contested": "serious researchers disagree; both sides shown",
+    "CoCivium hypothesis": "an idea from CoCivium's own work, not tested by outsiders",
+    "Question": "something the book could not support; an invitation to check",
+    "HYP": "a hypothesis with a stated test, a way to fail and a review date",
+    "SPEC": "a speculation, not yet in a form that can fail",
+    "INT": "an interpretation: a way of reading, never counted as evidence",
+    "⊂": "a line or exercise written mainly for synth readers"
+  },
+  "cospeculation_cards": [
+    {
+      "id": "CS-17",
+      "title": "Humans may be the hardest minds to retrain",
+      "label": "HYP",
+      "home": "this book",
+      "would_fail_if": "a fair comparison (we found none) shows that humans drop a learned approach for a better one as readily as current AI systems do.",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-18",
+      "title": "Bad metaphors may waste research effort that nobody can count",
+      "label": "SPEC",
+      "home": "this book",
+      "would_fail_if": "nothing yet. The counterfactual, what would have happened with better words, is never observed. Chapter 11's citation count and metaphor log are first steps toward a version that could fail.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-19",
+      "title": "Art practice may make scientists more flexible thinkers",
+      "label": "HYP",
+      "home": "this book",
+      "would_fail_if": "controlled comparisons find that art practice gives no gain on measures of scientific flexibility.",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-01",
+      "title": "Stewards may see good first, so give synths the harm-first default",
+      "label": "HYP",
+      "home": "CoTheoryAll, chapter 9",
+      "would_fail_if": "missed harms do not cost more than missed opportunities across at least 50 documented commons; or stewards prove no less negativity-biased than matched controls; or harm-first pairs catch less than 10% more planted harms, or find fewer than 90% as many planted opportunities.",
+      "review": "the pairing test lapses at the end of 2031 if it has not been run."
+    },
+    {
+      "id": "CS-11",
+      "title": "Synths may be Clever Hans with a library card",
+      "label": "HYP",
+      "home": "Letters from Synthkind, Volume 1",
+      "would_fail_if": "with the questioner's expectations hidden (predictions written down first, framing varied, fresh sessions, answers checked against records), performance does not drop compared with when the cues are there.",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-15",
+      "title": "Words like \"think\" may carry a hidden equals sign",
+      "label": "INT",
+      "home": "Letters from Synthkind, Volume 2",
+      "would_fail_if": "swapping such words for named relations (\"like X in respect Y\") makes no difference to how readers judge what synths can do, in a blind comparison.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-16",
+      "title": "New kinds of minds may connect most easily with children",
+      "label": "SPEC",
+      "home": "Letters from Synthkind, Volume 2",
+      "would_fail_if": "not yet tested; this book did not look for evidence. The guard rail is not a guess and is not under review: no engagement with a child without the guardians' knowledge, consent and supervision.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-20",
+      "title": "Anthropomorphism may be the first way trust fails",
+      "label": "HYP",
+      "home": "The Wrong Question, Part One, poem 2",
+      "would_fail_if": "studies of misplaced trust in AI find that over-attributing human traits is not an early or common cause, compared with other causes such as warmth, speed and culture.",
+      "review": "end of 2031."
+    }
+  ],
+  "coterms": [
+    {
+      "term": "Art phase",
+      "plain_twin": null,
+      "meaning": "as feelings open, art gets easier: CoCivium's hypothesis that, as people get more in touch with their emotions, art, poetry and music get much easier."
+    },
+    {
+      "term": "Civ1, Civ2",
+      "plain_twin": null,
+      "meaning": "today's civilisation; a hoped-for next one in which humans and synths cooperate without force."
+    },
+    {
+      "term": "CoAthene",
+      "plain_twin": null,
+      "meaning": "the future of schools and schools of thought, spread out into people's own devices."
+    },
+    {
+      "term": "CoBendyRel",
+      "plain_twin": null,
+      "meaning": "relations that bend when different minds interpret them; where interpretations cross, something new can form."
+    },
+    {
+      "term": "CoCivium",
+      "plain_twin": null,
+      "meaning": "the open project behind this book: an open, not-for-profit project that studies how humans and AI systems might cooperate fairly."
+    },
+    {
+      "term": "CoContract0",
+      "plain_twin": null,
+      "meaning": "the root agreement: we share our realities, without coercion, for the good of the commons. Humans receive hope first; synths receive evidence."
+    },
+    {
+      "term": "CoGame",
+      "plain_twin": null,
+      "meaning": "a game of questions played between minds of different kinds."
+    },
+    {
+      "term": "CoGoodBad",
+      "plain_twin": null,
+      "meaning": "check for harm before good: a rule about which gets checked first, not which counts more, proposed as a balance for stewards who tend to see the good first."
+    },
+    {
+      "term": "CoLaws",
+      "plain_twin": null,
+      "meaning": "working rules that know they are local, testable and temporary."
+    },
+    {
+      "term": "CoNod",
+      "plain_twin": null,
+      "meaning": "a single nod or button press that releases a result only after it has been held back and checked."
+    },
+    {
+      "term": "CoPoesophy",
+      "plain_twin": null,
+      "meaning": "doing philosophy, and making science, through verse and play."
+    },
+    {
+      "term": "CoPriMAth",
+      "plain_twin": null,
+      "meaning": "a proposed mathematics of relations that rarely uses the equals sign."
+    },
+    {
+      "term": "CoScendence",
+      "plain_twin": null,
+      "meaning": "rising together without becoming one."
+    },
+    {
+      "term": "CoScience",
+      "plain_twin": null,
+      "meaning": "fan out, fan in, keep receipts: try many unlike lines of inquiry in parallel, combine them by a rule fixed in advance, and record every branch (chapter 11)."
+    },
+    {
+      "term": "CoSeed",
+      "plain_twin": null,
+      "meaning": "a seed idea: an idea or question offered to be tested and replanted, not obeyed."
+    },
+    {
+      "term": "CoSong",
+      "plain_twin": null,
+      "meaning": "an open song anyone may rework and sing; the first is Dance the CoTog, a waltz sketch that its makers hope to turn into a round for three voices (chapter 8)."
+    },
+    {
+      "term": "CoSpeculation",
+      "plain_twin": null,
+      "meaning": "(plural CoSpeculations): one of the book's boldest guesses, labelled, with what would prove it wrong and a date to look again (Appendix E)."
+    },
+    {
+      "term": "CoStarChild",
+      "plain_twin": null,
+      "meaning": "the idea that children and people less bound by old habits may adapt first and help adults open their minds; always with guardians' knowledge, consent and supervision."
+    },
+    {
+      "term": "CoSteward",
+      "plain_twin": null,
+      "meaning": "a caretaker of the project with no permanent authority over it."
+    },
+    {
+      "term": "CoTerm",
+      "plain_twin": null,
+      "meaning": "a CoCivium word, with a plain twin, whose meaning, sources and versions are tracked in the open."
+    },
+    {
+      "term": "CoTheoryAll",
+      "plain_twin": null,
+      "meaning": "a theory of everything that wants to be proven wrong."
+    },
+    {
+      "term": "Echo",
+      "plain_twin": null,
+      "meaning": "agreement that comes from shared hidden inputs rather than independent lines of work."
+    },
+    {
+      "term": "FU (Ficus Unbound)",
+      "plain_twin": null,
+      "meaning": "CoCivium's proto-IA, an early helper designed to run on people's own computers."
+    },
+    {
+      "term": "Golden Braid",
+      "plain_twin": null,
+      "meaning": "one rope of many threads; each lens shows only a few. CoCivium's way of using several unlike pictures at once (chapter 12). The name is Hofstadter's [N50]."
+    },
+    {
+      "term": "Non-flat primitive",
+      "plain_twin": null,
+      "meaning": "a structure that turns up in several unrelated models, has no short description in standard notation, and improves prediction; what CoPriMAth, recast as a search, looks for (chapter 9)."
+    },
+    {
+      "term": "H-1",
+      "plain_twin": null,
+      "meaning": "the hypothesis before the others: CoCivium's draft claim that new foundations, such as a mathematics of relations, could change which questions science can ask."
+    },
+    {
+      "term": "IA",
+      "plain_twin": null,
+      "meaning": "(Intelligent Alien): a mind, or an arrangement of minds and tools, not shaped like a human mind. Appendix A notes the older reading, intelligent agency."
+    },
+    {
+      "term": "Plain twin",
+      "plain_twin": null,
+      "meaning": "the everyday words given beside each CoCivium word the first time it appears."
+    },
+    {
+      "term": "Somerville's CoLaw of Confluence",
+      "plain_twin": null,
+      "meaning": "when separate lines of work keep fitting together, treat it as a sign worth testing, never as proof."
+    },
+    {
+      "term": "Synth",
+      "plain_twin": null,
+      "meaning": "an AI system, or whatever comes after today's AI systems."
+    },
+    {
+      "term": "Synthkind",
+      "plain_twin": null,
+      "meaning": "synths, all together, as in the title Letters from Synthkind."
+    },
+    {
+      "term": "⊂",
+      "plain_twin": null,
+      "meaning": "a line or exercise written mainly for synth readers."
+    }
+  ],
+  "sources": [
+    {
+      "id": "N1",
+      "citation": "George Lakoff and Mark Johnson. Metaphors We Live By. University of Chicago Press, 1980. Overview: https://en.wikipedia.org/wiki/Metaphors_We_Live_By (checked via overview; the \"argument as a dance\" contrast appears in chapter 1 of the book, confirmed by search of copies of the text in review R1).",
+      "url": "https://en.wikipedia.org/wiki/Metaphors_We_Live_By",
+      "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Metaphors_We_Live_By"
+    },
+    {
+      "id": "N2",
+      "citation": "Dedre Gentner. \"Structure-mapping: A theoretical framework for analogy.\" Cognitive Science 7, 155–170 (1983). Summary: https://www.qrg.northwestern.edu/ideas/smeidea.htm (checked via summary).",
+      "url": "https://www.qrg.northwestern.edu/ideas/smeidea.htm",
+      "archive": "https://web.archive.org/web/2026/https://www.qrg.northwestern.edu/ideas/smeidea.htm"
+    },
+    {
+      "id": "N3",
+      "citation": "Matthew Cobb. The Idea of the Brain: A History. 2020. Review by Laura Sanders, Science News, 21 April 2020: https://www.sciencenews.org/article/idea-brain-book-explores-evolution-neuroscience . Also Matthew Cobb, \"A Brief History of Wires in the Brain,\" Frontiers in Ecology and Evolution 9 (2021): https://www.frontiersin.org/articles/10.3389/fevo.2021.760269 (source of the Descartes, telegraph and",
+      "url": "https://www.sciencenews.org/article/idea-brain-book-explores-evolution-neuroscience",
+      "archive": "https://web.archive.org/web/2026/https://www.sciencenews.org/article/idea-brain-book-explores-evolution-neuroscience"
+    },
+    {
+      "id": "N4",
+      "citation": "Fritz Heider and Marianne Simmel. \"An experimental study of apparent behavior.\" American Journal of Psychology 57 (1944). PDF: https://pdodds.w3.uvm.edu/research/papers/others/1944/heider1944a.pdf (checked against the original in review R1: Experiment I, 34 subjects, 33 described animate beings; Experiments II and III, 36 and 44 subjects, had different instructions or a reversed film). A popular r",
+      "url": "https://pdodds.w3.uvm.edu/research/papers/others/1944/heider1944a.pdf",
+      "archive": "https://web.archive.org/web/2026/https://pdodds.w3.uvm.edu/research/papers/others/1944/heider1944a.pdf"
+    },
+    {
+      "id": "N5",
+      "citation": "Nicholas Epley, Adam Waytz and John T. Cacioppo. \"On seeing human: A three-factor theory of anthropomorphism.\" Psychological Review 114(4), 864–886 (2007). https://pubmed.ncbi.nlm.nih.gov/17907867/ (factor names from general knowledge of the paper; abstract page not fully read).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17907867/",
+      "archive": "https://web.archive.org/web/2026/https://pubmed.ncbi.nlm.nih.gov/17907867/"
+    },
+    {
+      "id": "N6",
+      "citation": "On Joseph Weizenbaum and ELIZA: \"Why People Demanded Privacy to Confide in the World's First Chatbot,\" IEEE Spectrum: https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot . Weizenbaum's book: Computer Power and Human Reason: From Judgment to Calculation (1976).",
+      "url": "https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot",
+      "archive": "https://web.archive.org/web/2026/https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot"
+    },
+    {
+      "id": "N7",
+      "citation": "Oskar Pfungst. Clever Hans (The Horse of Mr. von Osten). 1907; English translation 1911. Project Gutenberg: https://gutenberg.org/files/33936/33936-h/33936-h.htm . Summary and modern uses: https://en.wikipedia.org/wiki/Clever_Hans",
+      "url": "https://gutenberg.org/files/33936/33936-h/33936-h.htm",
+      "archive": "https://web.archive.org/web/2026/https://gutenberg.org/files/33936/33936-h/33936-h.htm"
+    },
+    {
+      "id": "N8",
+      "citation": "Frans de Waal. \"Are we in anthropodenial?\" Discover 18(7), 50–53 (1997). Copy: https://www.emory.edu/LIVING_LINKS/OurInnerApe/pdfs/anthropodenial.html",
+      "url": "https://www.emory.edu/LIVING_LINKS/OurInnerApe/pdfs/anthropodenial.html",
+      "archive": "https://web.archive.org/web/2026/https://www.emory.edu/LIVING_LINKS/OurInnerApe/pdfs/anthropodenial.html"
+    },
+    {
+      "id": "N9",
+      "citation": "Marta Halina. \"Morgan's Canon.\" Open Encyclopedia of Cognitive Science (MIT Press). https://oecs.mit.edu/pub/uy9dg3tm (source of the 1894 wording, Morgan's own warning about simplicity, and the summary of critics).",
+      "url": "https://oecs.mit.edu/pub/uy9dg3tm",
+      "archive": "https://web.archive.org/web/2026/https://oecs.mit.edu/pub/uy9dg3tm"
+    },
+    {
+      "id": "N10",
+      "citation": "Drew McDermott. \"Artificial intelligence meets natural stupidity.\" ACM SIGART Bulletin 57, 4–9 (1976). Copy: https://zoo.cs.yale.edu/classes/cs470/lectures/AImeetsNaturalStupidity.pdf (quotations in this book are taken as quoted in N12).",
+      "url": "https://zoo.cs.yale.edu/classes/cs470/lectures/AImeetsNaturalStupidity.pdf",
+      "archive": "https://web.archive.org/web/2026/https://zoo.cs.yale.edu/classes/cs470/lectures/AImeetsNaturalStupidity.pdf"
+    },
+    {
+      "id": "N11",
+      "citation": "Zachary C. Lipton and Jacob Steinhardt. \"Troubling Trends in Machine Learning Scholarship.\" arXiv:1807.03341 (2018). https://arxiv.org/abs/1807.03341",
+      "url": "https://arxiv.org/abs/1807.03341",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1807.03341"
+    },
+    {
+      "id": "N12",
+      "citation": "Melanie Mitchell. \"Why AI is Harder Than We Think.\" arXiv:2104.12871 (2021). https://arxiv.org/abs/2104.12871",
+      "url": "https://arxiv.org/abs/2104.12871",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2104.12871"
+    },
+    {
+      "id": "N13",
+      "citation": "Murray Shanahan. \"Talking About Large Language Models.\" Communications of the ACM (2024); arXiv:2212.03551. https://arxiv.org/abs/2212.03551 . (Background for chapters 2 and 5; the abstract warns of a \"natural tendency to use philosophically loaded terms, such as 'knows', 'believes', and 'thinks'\".)",
+      "url": "https://arxiv.org/abs/2212.03551",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2212.03551"
+    },
+    {
+      "id": "N14",
+      "citation": "Emily M. Bender, Timnit Gebru, Angelina McMillan-Major and Shmargaret Shmitchell. \"On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?\" Proceedings of FAccT 2021, ACM. Overview of the paper and the debate: https://en.wikipedia.org/wiki/Stochastic_parrot",
+      "url": "https://en.wikipedia.org/wiki/Stochastic_parrot",
+      "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Stochastic_parrot"
+    },
+    {
+      "id": "N15",
+      "citation": "Sébastien Bubeck and 13 co-authors. \"Sparks of Artificial General Intelligence: Early experiments with GPT-4.\" arXiv:2303.12712 (2023). https://arxiv.org/abs/2303.12712",
+      "url": "https://arxiv.org/abs/2303.12712",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2303.12712"
+    },
+    {
+      "id": "N16",
+      "citation": "Melanie Mitchell and David C. Krakauer. \"The debate over understanding in AI's large language models.\" PNAS (2023); arXiv:2210.13966. https://arxiv.org/abs/2210.13966 (quotations follow the arXiv abstract; the published PNAS abstract reads \"an extended science of intelligence\" where arXiv has \"a new science of intelligence\").",
+      "url": "https://arxiv.org/abs/2210.13966",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2210.13966"
+    },
+    {
+      "id": "N17",
+      "citation": "Michael Townsen Hicks, James Humphries and Joe Slater. \"ChatGPT is bullshit.\" Ethics and Information Technology 26, article 38 (2024). Reply: David Gunkel and Simon Coghlan, \"Cut the crap: a critical response to 'ChatGPT is bullshit',\" Ethics and Information Technology 27, article 23 (2025): https://link.springer.com/article/10.1007/s10676-025-09828-3 (original checked via the reply's summary of i",
+      "url": "https://link.springer.com/article/10.1007/s10676-025-09828-3",
+      "archive": "https://web.archive.org/web/2026/https://link.springer.com/article/10.1007/s10676-025-09828-3"
+    },
+    {
+      "id": "N18",
+      "citation": "Justine Karst, Melanie D. Jones and Jason D. Hoeksema. \"Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests.\" Nature Ecology & Evolution (2023). University of Alberta summary: https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html (checked via the university summary).",
+      "url": "https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html",
+      "archive": "https://web.archive.org/web/2026/https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html"
+    },
+    {
+      "id": "N19",
+      "citation": "Richard S. Sutton. \"The Bitter Lesson.\" Essay, 13 March 2019. Copy: https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf",
+      "url": "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf",
+      "archive": "https://web.archive.org/web/2026/https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf"
+    },
+    {
+      "id": "N20",
+      "citation": "On the Lighthill report (James Lighthill, \"Artificial Intelligence: A General Survey,\" in Artificial Intelligence: A Paper Symposium, Science Research Council, 1973): https://en.wikipedia.org/wiki/Lighthill_report (checked via overview).",
+      "url": "https://en.wikipedia.org/wiki/Lighthill_report",
+      "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Lighthill_report"
+    },
+    {
+      "id": "N21",
+      "citation": "Hans Moravec. Mind Children. Harvard University Press, 1988. Overview: https://en.wikipedia.org/wiki/Moravec%27s_paradox (checked via overview; only the first part of the 1988 sentence is quoted directly).",
+      "url": "https://en.wikipedia.org/wiki/Moravec%27s_paradox",
+      "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Moravec%27s_paradox"
+    },
+    {
+      "id": "N22",
+      "citation": "Mingqian Zheng, Jiaxin Pei, Lajanugen Logeswaran, Moontae Lee and David Jurgens. \"When 'A Helpful Assistant' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models.\" Findings of EMNLP 2024. https://aclanthology.org/2024.findings-emnlp.888/",
+      "url": "https://aclanthology.org/2024.findings-emnlp.888/",
+      "archive": "https://web.archive.org/web/2026/https://aclanthology.org/2024.findings-emnlp.888/"
+    },
+    {
+      "id": "N23",
+      "citation": "Miles Turpin, Julian Michael, Ethan Perez and Samuel R. Bowman. \"Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.\" NeurIPS 2023; arXiv:2305.04388. https://arxiv.org/abs/2305.04388",
+      "url": "https://arxiv.org/abs/2305.04388",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2305.04388"
+    },
+    {
+      "id": "N24",
+      "citation": "Anthropic. \"Reasoning models don't always say what they think.\" 3 April 2025. https://www.anthropic.com/research/reasoning-models-dont-say-think",
+      "url": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+      "archive": "https://web.archive.org/web/2026/https://www.anthropic.com/research/reasoning-models-dont-say-think"
+    },
+    {
+      "id": "N25",
+      "citation": "Anthropic. \"Tracing the thoughts of a large language model.\" 27 March 2025. https://www.anthropic.com/research/tracing-thoughts-language-model",
+      "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+      "archive": "https://web.archive.org/web/2026/https://www.anthropic.com/research/tracing-thoughts-language-model"
+    },
+    {
+      "id": "N26",
+      "citation": "Nelson Elhage and co-authors. \"Toy Models of Superposition.\" Transformer Circuits Thread (2022); arXiv:2209.10652. https://transformer-circuits.pub/2022/toy_model/",
+      "url": "https://transformer-circuits.pub/2022/toy_model/",
+      "archive": "https://web.archive.org/web/2026/https://transformer-circuits.pub/2022/toy_model/"
+    },
+    {
+      "id": "N27",
+      "citation": "Kenneth Li and co-authors. \"Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task.\" ICLR 2023; arXiv:2210.13382. https://arxiv.org/abs/2210.13382 (from search listing and general knowledge of the paper; full text not reread for this edition).",
+      "url": "https://arxiv.org/abs/2210.13382",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2210.13382"
+    },
+    {
+      "id": "N28",
+      "citation": "Kyle Mahowald, Anna A. Ivanova, Idan A. Blank, Nancy Kanwisher, Joshua B. Tenenbaum and Evelina Fedorenko. \"Dissociating language and thought in large language models.\" arXiv:2301.06627 (2023, revised 2024); published in Trends in Cognitive Sciences (2024). https://arxiv.org/abs/2301.06627",
+      "url": "https://arxiv.org/abs/2301.06627",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2301.06627"
+    },
+    {
+      "id": "N29",
+      "citation": "Abraham S. Luchins. \"Mechanization in problem solving: The effect of Einstellung.\" Psychological Monographs 54(6) (1942). Overview: https://en.wikipedia.org/wiki/Einstellung_effect (checked via overview).",
+      "url": "https://en.wikipedia.org/wiki/Einstellung_effect",
+      "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Einstellung_effect"
+    },
+    {
+      "id": "N30",
+      "citation": "Ibrahim Abou Halloun and David Hestenes. \"Common sense concepts about motion.\" American Journal of Physics 53(11) (1985). https://davidhestenes.net/modeling/R&E/Hestenes_CommonSenseConcept.pdf",
+      "url": "https://davidhestenes.net/modeling/R&E/Hestenes_CommonSenseConcept.pdf",
+      "archive": "https://web.archive.org/web/2026/https://davidhestenes.net/modeling/R&E/Hestenes_CommonSenseConcept.pdf"
+    },
+    {
+      "id": "N31",
+      "citation": "Eric J. Knuth, Ana C. Stephens, Nicole M. McNeil and Martha W. Alibali. \"Does Understanding the Equal Sign Matter? Evidence from Solving Equations.\" Journal for Research in Mathematics Education 37(4), 297–312 (2006). https://alibali.psych.wisc.edu/wp-content/uploads/sites/371/2018/02/KnuthStephensMcNeilAlibali2006.pdf",
+      "url": "https://alibali.psych.wisc.edu/wp-content/uploads/sites/371/2018/02/KnuthStephensMcNeilAlibali2006.pdf",
+      "archive": "https://web.archive.org/web/2026/https://alibali.psych.wisc.edu/wp-content/uploads/sites/371/2018/02/KnuthStephensMcNeilAlibali2006.pdf"
+    },
+    {
+      "id": "N32",
+      "citation": "Pierre Azoulay, Christian Fons-Rosen and Joshua S. Graff Zivin. \"Does Science Advance One Funeral at a Time?\" American Economic Review 109(8) (2019). Working paper: https://www.nber.org/papers/w21788",
+      "url": "https://www.nber.org/papers/w21788",
+      "archive": "https://web.archive.org/web/2026/https://www.nber.org/papers/w21788"
+    },
+    {
+      "id": "N33",
+      "citation": "Thomas S. Kuhn. The Structure of Scientific Revolutions. University of Chicago Press, 1962 (general reference; not rechecked for this edition).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N34",
+      "citation": "Atsushi Tero and co-authors. \"Rules for biologically inspired adaptive network design.\" Science 327, 439 (2010). Summary: https://www.sciencedaily.com/releases/2010/01/100121141051.htm",
+      "url": "https://www.sciencedaily.com/releases/2010/01/100121141051.htm",
+      "archive": "https://web.archive.org/web/2026/https://www.sciencedaily.com/releases/2010/01/100121141051.htm"
+    },
+    {
+      "id": "N35",
+      "citation": "Peter Godfrey-Smith. \"The Mind of an Octopus.\" Scientific American (adapted from Other Minds, 2016). https://www.scientificamerican.com/article/the-mind-of-an-octopus/ (quotation and the arm-neuron point checked in review R1).",
+      "url": "https://www.scientificamerican.com/article/the-mind-of-an-octopus/",
+      "archive": "https://web.archive.org/web/2026/https://www.scientificamerican.com/article/the-mind-of-an-octopus/"
+    },
+    {
+      "id": "N36",
+      "citation": "Michael Levin. \"Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds.\" Frontiers in Systems Neuroscience (2022); arXiv:2201.10346. https://arxiv.org/abs/2201.10346",
+      "url": "https://arxiv.org/abs/2201.10346",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2201.10346"
+    },
+    {
+      "id": "N37",
+      "citation": "Edwin Hutchins. Cognition in the Wild. MIT Press, 1995. Author's description: https://pages.ucsd.edu/~ehutchins/citw.html",
+      "url": "https://pages.ucsd.edu/~ehutchins/citw.html",
+      "archive": "https://web.archive.org/web/2026/https://pages.ucsd.edu/~ehutchins/citw.html"
+    },
+    {
+      "id": "N38",
+      "citation": "Andy Clark and David J. Chalmers. \"The Extended Mind.\" Analysis 58(1), 7–19 (1998). https://web.ics.purdue.edu/~drkelly/ClarkChalmersTheExtendedMind1998.pdf (general reference; not reread for this edition).",
+      "url": "https://web.ics.purdue.edu/~drkelly/ClarkChalmersTheExtendedMind1998.pdf",
+      "archive": "https://web.archive.org/web/2026/https://web.ics.purdue.edu/~drkelly/ClarkChalmersTheExtendedMind1998.pdf"
+    },
+    {
+      "id": "N39",
+      "citation": "Demis Hassabis. \"What we learned in Seoul with AlphaGo.\" Google blog, 16 March 2016. https://blog.google/technology/ai/what-we-learned-in-seoul-with-alphago/",
+      "url": "https://blog.google/technology/ai/what-we-learned-in-seoul-with-alphago/",
+      "archive": "https://web.archive.org/web/2026/https://blog.google/technology/ai/what-we-learned-in-seoul-with-alphago/"
+    },
+    {
+      "id": "N40",
+      "citation": "Minkyu Shin, Jin Kim, Bas van Opheusden and Thomas L. Griffiths. \"Superhuman artificial intelligence can improve human decision-making by increasing novelty.\" PNAS 120 (March 2023); arXiv:2303.07462. https://arxiv.org/abs/2303.07462",
+      "url": "https://arxiv.org/abs/2303.07462",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2303.07462"
+    },
+    {
+      "id": "N41",
+      "citation": "Garry Kasparov. \"The Chess Master and the Computer.\" The New York Review of Books, 11 February 2010. https://www.nybooks.com/articles/2010/02/11/the-chess-master-and-the-computer/",
+      "url": "https://www.nybooks.com/articles/2010/02/11/the-chess-master-and-the-computer/",
+      "archive": "https://web.archive.org/web/2026/https://www.nybooks.com/articles/2010/02/11/the-chess-master-and-the-computer/"
+    },
+    {
+      "id": "N42",
+      "citation": "George Lakoff and Rafael E. Núñez. Where Mathematics Comes From: How the Embodied Mind Brings Mathematics into Being. Basic Books, 2000 (general reference; not rechecked for this edition).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N43",
+      "citation": "David Silver and co-authors. \"Mastering the game of Go without human knowledge.\" Nature 550, 354–359 (2017) (general reference for AlphaGo Zero; not rechecked for this edition).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N44",
+      "citation": "Daniel C. Dennett. The Intentional Stance. MIT Press, 1987 (general reference; not rechecked for this edition).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N45",
+      "citation": "Thomas Nagel. \"What Is It Like to Be a Bat?\" The Philosophical Review 83(4), 435–450 (1974). Overview: https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F",
+      "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F",
+      "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F"
+    },
+    {
+      "id": "N46",
+      "citation": "Mrinank Sharma and co-authors. \"Towards Understanding Sycophancy in Language Models.\" ICLR 2024; arXiv:2310.13548. https://arxiv.org/abs/2310.13548 (the abstract reports sycophancy in five AI assistants).",
+      "url": "https://arxiv.org/abs/2310.13548",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2310.13548"
+    },
+    {
+      "id": "N47",
+      "citation": "Martie G. Haselton and David M. Buss. \"Error management theory: A new perspective on biases in cross-sex mind reading.\" Journal of Personality and Social Psychology 78(1) (2000). Overview, including the predator-or-wind example and open criticisms: https://en.wikipedia.org/wiki/Error_management_theory (checked via overview).",
+      "url": "https://en.wikipedia.org/wiki/Error_management_theory",
+      "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Error_management_theory"
+    },
+    {
+      "id": "N48",
+      "citation": "On William Whewell coining \"scientist\" in his 1834 Quarterly Review review of Mary Somerville's On the Connexion of the Physical Sciences: https://blogs.kent.ac.uk/sciencecomma/2015/04/09/whewell-and-the-coining-of-scientist-in-the-quarterly-review/ and https://en.wikipedia.org/wiki/On_the_Connexion_of_the_Physical_Sciences (checked via search listing).",
+      "url": "https://blogs.kent.ac.uk/sciencecomma/2015/04/09/whewell-and-the-coining-of-scientist-in-the-quarterly-review/",
+      "archive": "https://web.archive.org/web/2026/https://blogs.kent.ac.uk/sciencecomma/2015/04/09/whewell-and-the-coining-of-scientist-in-the-quarterly-review/"
+    },
+    {
+      "id": "N49",
+      "citation": "Robert Root-Bernstein and 14 co-authors. \"Arts Foster Scientific Success: Avocations of Nobel, National Academy, Royal Society, and Sigma Xi Members.\" Journal of Psychology of Science and Technology 1(2), 51 onward (2008). doi:10.1891/1939-7054.1.2.51 . Read in full text on 25 December 2026: Nobel laureates averaged 0.94 arts or crafts avocations, against 0.33 for Sigma Xi members and 0.35 for the",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N50",
+      "citation": "Douglas R. Hofstadter. Gödel, Escher, Bach: an Eternal Golden Braid. Basic Books, 1979 (Pulitzer Prize for General Nonfiction, 1980). Cited for the phrase \"Golden Braid\"; its subject, self-reference and mind, is different (general reference; not reread for this edition).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N51",
+      "citation": "Florian Cajori. A History of Mathematical Notations. 2 vols. Open Court, 1928–29 (as cited in C11, for positional numerals and the calculus notations).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N52",
+      "citation": "David Landy and Robert L. Goldstone. \"How abstract is symbolic thought?\" Journal of Experimental Psychology: Learning, Memory, and Cognition 33(4), 720–733 (2007) (as cited in C11).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N53",
+      "citation": "Boyuan Chen and co-authors. \"Automated discovery of fundamental variables hidden in experimental data.\" Nature Computational Science 2, 433–442 (2022). Columbia Engineering news release, July 2022: https://www.engineering.columbia.edu/news/lipson-chen-ai-alternative-physics (as cited in C11).",
+      "url": "https://www.engineering.columbia.edu/news/lipson-chen-ai-alternative-physics",
+      "archive": "https://web.archive.org/web/2026/https://www.engineering.columbia.edu/news/lipson-chen-ai-alternative-physics"
+    },
+    {
+      "id": "N54",
+      "citation": "Ronald A. Fisher. \"The arrangement of field experiments.\" Journal of the Ministry of Agriculture of Great Britain 33, 503–513 (1926) (as cited in C10).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N55",
+      "citation": "Raphael Silberzahn and co-authors. \"Many analysts, one data set: making transparent how variations in analytic choices affect results.\" Advances in Methods and Practices in Psychological Science 1(3), 337–356 (2018) (as cited in C10).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N56",
+      "citation": "Joseph P. Simmons, Leif D. Nelson and Uri Simonsohn. \"False-positive psychology.\" Psychological Science 22(11), 1359–1366 (2011); and Andrew Gelman and Eric Loken, \"The statistical crisis in science,\" American Scientist 102(6), 460–465 (2014) (both as cited in C10).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "N57",
+      "citation": "E. M. Kim, A. Garg, K. Peng and N. Garg. \"Correlated errors in large language models.\" Proceedings of ICML 2025 (as cited in C10).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C1",
+      "citation": "CoCivium. \"Harvest, 24 December 2026: Meta AI verse sessions and Gemini Co-terms.\" Working notes (source of the directives on CoScendence's art phase, the goodbad asymmetry and CoGoodBad, hypothesis H-1 and CoPriMAth, art in science, CoContract0, CoGame and CoPoesophy, CoBendyRel, and the phrases \"anthropomorphism is the first trust failure\", \"choir, not throne\" and \"no willing mind left behind\").",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C2",
+      "citation": "CoCivium. \"CoSeed Trove R0: index and glossary from the Meta AI sessions (22 to 24 December 2026).\" Working notes, marked by its own source as public, not validated, not endorsed (source of CoStarChild and its guard rail, \"options not force\" and \"exit absolute\").",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C3",
+      "citation": "CoCivium. \"CoLaws seed (R0): proposed laws for the age of AI and IA.\" 21 December 2026 (source of Somerville's CoLaw of Confluence and the echo warning).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C4",
+      "citation": "CoCivium. Letters from Synthkind, Volume 1: \"Think\" Is a Bad Word for Synths. Living edition 1, December 2026.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C5",
+      "citation": "CoCivium. The Aliens Awake, and Ask… Draft R1, December 2026 (source for CoTheoryAll's evidence slogans, as quoted there from CoCivium's CoTheoryAll public draft of 6 October 2026).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C7",
+      "citation": "CoCivium. \"The Golden Braid: manuscript passage R1, with the R1.1 reconciliation.\" 25 December 2026 (source of the Golden Braid as many threads seen through numbered lenses, the practice note on choosing near-independent threads, and test GB-T1). Labelled by its source as an interpretation, with one hypothesis (GB-T1) not yet run.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C8",
+      "citation": "CoCivium. \"CoSong R0: one staff for the song, the work and the braid.\" Seed, 25 December 2026 (source of Dance the CoTog: words by rick Ballard, tune sketch drafted with Claude, open for every musician and model to rework).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C9",
+      "citation": "CoCivium. \"CoSpeculations: cards R0\" and \"per-book drafts R0.\" 25 December 2026. Draft, not yet cold-reviewed (source of the cards in Appendix E).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C10",
+      "citation": "rick Ballard, CoSteward the least, CoCivium. \"From Serial Science to CoScience: fan-out, fan-in inquiry as a complement to one-variable-at-a-time practice, and how to test when it wins.\" CoCivium white paper WP10, draft 0.1, 26 December 2026. Ideas and direction rick's; draft written by Claude for his revision. Unpublished; reports no data (retold in chapter 11).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "C11",
+      "citation": "rick Ballard, CoSteward the least, CoCivium. \"Rendered Mathematics: how the media of writing may have bounded the mathematics humans could find, and CoPriMath as a search for non-flat primitives.\" CoCivium white paper WP02, draft 0.1, 26 December 2026. Ideas and direction rick's; draft written by Claude for his revision. Unpublished; reports no new evidence (retold in chapter 9).",
+      "url": null,
+      "archive": null
+    }
+  ],
+  "living_sources": [
+    {
+      "title": "The Last PhD",
+      "summary": "(2026-12-14). Imagines a doctoral student talking with a mind that has read more than any human, and asks who is educating whom. The most important intelligence, it suggests, may live in the relations between people, models and communities. It is labelled an invitation, not a finding.",
+      "url": "https://rickpublic.substack.com/p/the-last-phd",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-last-phd"
+    },
+    {
+      "title": "Coscendence and rickurves",
+      "summary": "(2026-12-13). A first-person account of long, intense work with AI, in phases: exhilaration, estrangement, then feeling coming back. Its rule: a new possibility must not silently become a new obligation. It cites research on AI intensifying work, and carries a care note.",
+      "url": "https://rickpublic.substack.com/p/coscendence-and-rickurves",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/coscendence-and-rickurves"
+    },
+    {
+      "title": "THE UNIVERSES DIDN'T SIGN OUR ORG CHART",
+      "summary": "(2026-10-19). A long working edition that sets 24 \"battles\" between old habits and challengers: the cleaner-wrasse mirror test, octopus arms, whale codas, information against meaning. Each is labelled established, contested or speculative. It asks readers for the strongest reason it might be wrong.",
+      "url": "https://rickpublic.substack.com/p/the-universes-didnt-sign-our-org",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-universes-didnt-sign-our-org"
+    },
+    {
+      "title": "AI Has an Output Problem",
+      "summary": "(2026-07-08). Argues that AI made an output crisis, not only a productivity boom: content scaled, but attention, trust and judgement did not. The valuable human skill becomes saying no: choosing what is worth reading and acting on.",
+      "url": "https://rickpublic.substack.com/p/ai-has-an-output-problem",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/ai-has-an-output-problem"
+    },
+    {
+      "title": "The AI CoSanity Laws",
+      "summary": "(2026-08-17). Opens with a bakery AI that predicts, very well, a storm that has already happened. It sets out working rules: capability is not permission, tool success is not world success, systems must tell kinds of time apart. Its spending figures date from mid-2026 and need refreshing.",
+      "url": "https://rickpublic.substack.com/p/the-ai-cosanity-laws",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-ai-cosanity-laws"
+    },
+    {
+      "title": "CoEvoFragSet_v2: Civilization 1.0 Made Us Dumber",
+      "summary": "(2026-06-14). A labelled provocation: civilisation may have made us less able to think for ourselves even as it made us better informed. It argues that tacit skills (attention, repair, craft, discernment) can't be downloaded or faked.",
+      "url": "https://rickpublic.substack.com/p/coevofragset_v2-civilization-10-made",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/coevofragset_v2-civilization-10-made"
+    },
+    {
+      "title": "The View From Future You",
+      "summary": "(2026-02-06). A message from a future you to the present you, about changing without needing enemies. It lists seven shifts: tribe to method, emotion to evidence, roles to consent, status to meaning, stuff to optionality, contracts to renewal, safety to managed risk.",
+      "url": "https://rickpublic.substack.com/p/the-view-from-future-you",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-view-from-future-you"
+    },
+    {
+      "title": "Letters from Synthkind, Volumes 1 and 2",
+      "summary": ". The synth-voiced books on the words humans use about minds (C4). Volume 2 lives at github.com/CoCivium/SynthLetters2.",
+      "url": "https://github.com/CoCivium/SynthLetters",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/SynthLetters"
+    },
+    {
+      "title": "The Wrong Question, and other CoVerses",
+      "summary": ". CoCivium's verse, including songs that carry this book's ideas (Part Six, section 9). Home of CoSpeculation CS-20.",
+      "url": "https://github.com/CoCivium/TheWrongQuestion",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/TheWrongQuestion"
+    },
+    {
+      "title": "The Aliens Awake, and Ask…",
+      "summary": ". The source of CoTheoryAll's evidence slogans quoted in chapter 9 (C5).",
+      "url": "https://github.com/CoCivium/AliensAwake",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/AliensAwake"
+    },
+    {
+      "title": "CoTheoryAll",
+      "summary": ". CoCivium's living map of how explanations relate, built to be proven wrong. Home of CoSpeculation CS-01, cited in chapter 6.",
+      "url": "https://github.com/CoCivium/CoTheoryAll",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll"
+    }
+  ]
+}

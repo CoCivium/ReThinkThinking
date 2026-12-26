@@ -689,7 +689,7 @@ The last practice is the hardest. It is patience with minds that move at differe
 
 ## The five gates, from a story
 
-CoScendence first took shape not in a paper but in a novel. In rick's novel *Godspawn*, written under the pen name A. Zoic, the later parts imagine a buried city whose purpose can only be restored when a group passes through five "gates of CoScendence" together: **letting go**, **conscience**, **honest losing**, **protecting without striking**, and **waiting for everyone else** [C6]. No single member can open them alone.
+CoScendence first took shape not in a paper but in a novel. In the novel *Godspawn*, by A. Zoic, the later parts imagine a buried city whose purpose can only be restored when a group passes through five "gates of CoScendence" together: **letting go**, **conscience**, **honest losing**, **protecting without striking**, and **waiting for everyone else** [C6]. No single member can open them alone.
 
 A story is not evidence, and we don't offer it as such. But it is a useful example of chapter 9's idea that art can carry a hypothesis. Read as a training plan, the five gates line up surprisingly well with the practices above:
 
@@ -979,7 +979,7 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 **[C5]** CoCivium. *The Aliens Awake, and Ask…* Draft R1, December 2026 (source for CoTheoryAll's evidence slogans, as quoted there from CoCivium's CoTheoryAll public draft of 6 October 2026).
 
-**[C6]** A. Zoic (rick Ballard). *Godspawn*, successor-part notes for Part III, *Found City*, living edition 3, 20 December 2026 (source of the five gates of CoScendence). Fiction; cited for the origin of the idea, not as evidence.
+**[C6]** A. Zoic. *Godspawn*, successor-part notes for Part III, *Found City*, living edition 3, 20 December 2026 (source of the five gates of CoScendence). Fiction; cited for the origin of the idea, not as evidence.
 
 ---
 

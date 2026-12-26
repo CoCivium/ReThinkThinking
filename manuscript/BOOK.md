@@ -1,8 +1,20 @@
+# Reading paths
+
+*Three ways through this book. Each one stands on its own.*
+
+**15 minutes.** Read "The front door", then Chapter 1 (the borrowed map), Chapter 3 (wishful words in the lab) and Chapter 12 (what we don't know). That gives you the whole argument: every comparison hides something, names steer research, and here is what nobody knows yet. If you stop there, you have the book.
+
+**An evening.** Add Chapter 2 (seeing faces in everything), Chapter 6 (why humans may be the hardest to retrain), Chapter 9 (new starting assumptions) and Chapter 10 (CoScendence). Try one "Carry it with you" exercise before bed.
+
+**All of it.** Read Chapters 1 to 12 in order; each hands you on to the next. Chapter 5 is the most technical, and it says so at the top. The appendices are reference: how the book works (A), plain twins (B), notes and sources (C), how it was made and who reviewed it (D), its boldest guesses (E), and living sources with summaries and archive links (F).
+
+*If you have one minute:* before you trust a comparison, ask what it hides.
+
 # Foreword
 
-*Living edition 3, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome; see "How this book was made" (Appendix D).*
+*Living edition 4, 26 December 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome; see "How this book was made" (Appendix D).*
 
-*Each edition is meant to be read and edited by its human steward before release. He has read every edition, this one included; so far every AI review has been by Claude sessions (Appendix D).*
+*Each edition is meant to be read and edited by its human steward before release. He has read every edition so far; so far every AI review has been by Claude sessions (Appendix D).*
 
 A few plain conventions. A *synth* is an AI system, or whatever comes after today's AI systems. Lines and exercises that begin with **⊂** are written mainly for synth readers; humans are welcome to read them too, and nothing is hidden. Claims carry plain labels: **Established**, **Contested**, **CoCivium hypothesis**, and **[Question: …]** for what we could not support: an invitation to check, not a finding. Every CoCivium word gets a plain twin the first time it appears. The full key is in Appendix A, the glossary in Appendix B, and the book's boldest guesses, each with a way to fail, in Appendix E.
 
@@ -259,6 +271,8 @@ So a synth is not a neutral observer of human bias. It is, at least at first, a 
 ---
 
 # Chapter 5. How models actually work, in plain words
+
+*Skip if you already know how language models are trained and run. The one thing to carry on: whatever a model turns out to be, the human words for minds don't describe it well.*
 
 If you could open the trained core of a language model, its weights, you would find no words in it at all. No sentences, no facts filed by topic, no little dictionary of meanings. Only numbers, billions of them. Everything the model does with words, it does by way of those numbers.
 
@@ -534,6 +548,22 @@ What could this mean in practice? Here is a fair reading. In everyday life and m
 
 There is related, established work on where mathematics comes from. In 2000, George Lakoff and the psychologist Rafael Núñez argued in *Where Mathematics Comes From* that much of mathematics is built from human bodily experience through conceptual metaphor [N42]. **Contested** (many mathematicians and philosophers reject the strong version). If they are even partly right, then mathematics, too, is a borrowed map, and it is reasonable to ask what a mathematics drawn by, or with, a different kind of mind might look like.
 
+## Rendered mathematics
+
+*Skip if you've had enough mathematics for one chapter. The short version: the page we write on may have steered which mathematics we found first, and there are tests that could show it didn't.*
+
+A newer CoCivium working paper, *Rendered Mathematics*, takes the borrowed-map idea one step further [C11]. It's a first draft, written by Claude from rick's notes for him to revise, and it reports no new evidence. Here is its argument in plain words.
+
+For most of history, mathematics has been written on something flat: clay, papyrus, paper, now screens. It is written in sequence, one mark after another, and in symbols. The paper calls these three properties **flat**, **sequential** and **symbolic**. Its claim is that they acted like a streetlight. We searched where the light fell. Mathematics that fits neatly into rows of symbols was found earlier and grown further. Mathematics that needs many dimensions at once came later, or by detours.
+
+It doesn't say flat mathematics is false. A theorem proved on paper is no less true for that. The claim is about the order of discovery, and so about which tools science had at any date. **CoCivium hypothesis.**
+
+There is history on its side. When a better notation arrived, people could suddenly do more. Positional numerals let the page do sums that counting boards left to the hands. Leibniz's calculus notation spread on the Continent, while Britain kept Newton's dots for much of the eighteenth century; how much that slowed British analysis is still debated [N51]. And experiments show that even the spacing in an equation changes how people read it [N52]. **Established** (the cases); **contested** (what they add up to).
+
+The paper also looks at machines. Systems trained on raw data, with no notation at all, build internal pictures of their own. So far, what they find either turns out to be known mathematics or stays unexplained. One system, shown videos of a swinging double pendulum, decided it needed about 4.7 variables, close to the textbook 4. Two of its variables loosely matched the arm angles; nobody knows what the other two are [N53]. That is suggestive. It is not a new mathematics.
+
+So the paper recasts CoPriMAth as a search: for a *non-flat primitive*, a structure that turns up in several unrelated models, has no short description in standard notation, and improves prediction when it's added. It names the relational fields CoPriMAth borrows from, among them category theory and relation algebra, which partly answers the question above. And it states three tests, each with a result that would sink it, and a date. If nothing is found by the end of 2031, the strong version of the idea lapses.
+
 ## Theories that want to be wrong
 
 CoCivium's **CoTheoryAll** (plain twin: *a theory of everything that wants to be proven wrong*) takes an attitude rather than a position. It treats disagreement as a contribution, and it insists on keeping apart different kinds of support: evidence, proof, model fit, consensus and popularity. Its slogans include: consensus isn't truth; prestige isn't evidence; minority status isn't falsehood [C5]. **CoCivium hypothesis** (as a method).
@@ -661,6 +691,28 @@ This chapter collects practical advice. It is for anyone who does research, teac
 5. **Count your own citations.** The forest-network review found unsupported citations rising over time [N18]. Pick ten of your own recent citations at random and check whether each source actually says what you cited it for. Record the rate. That's a start on measuring your own wasted effort.
 6. **Keep a metaphor log.** For a year, record each major analogy your group relies on and what it led you to try. At the end, mark which led somewhere and which didn't. **[Question: no lab we know of has published such a log; we'd welcome one.]**
 
+## Fan out, fan in: from serial science to CoScience
+
+A second CoCivium working paper, *From Serial Science to CoScience*, turns this field guide's advice into a single pattern [C10]. Like *Rendered Mathematics* in chapter 9, it is a first draft, written by Claude from rick's notes for him to revise, and it reports no data. Here it is in plain words.
+
+Much of science is serial. One hypothesis, one analysis, one thing changed at a time. That habit has real virtues: when only one thing changes, you can tell what caused the difference. But it isn't a law of method. A hundred years ago, in 1926, the statistician Ronald Fisher called the advice to ask Nature one question at a time "wholly mistaken" [N54]. Designs that change several factors at once can find effects that one-at-a-time testing misses, especially when factors interact.
+
+The paper calls the alternative **CoScience** (plain twin: *fan out, fan in, keep receipts*). It has three steps.
+
+1. **Fan out.** Try many hypotheses, analyses, models or teams in parallel, as unlike each other as you can make them.
+2. **Fan in.** Combine the results by a rule you wrote down *before* you saw them.
+3. **Keep receipts.** Record every branch, including the ones that failed.
+
+Much of this already exists under other names. In one well-known study, 29 teams analysed the same football data on referees and players' skin tone. Their estimates ranged widely: twenty teams found a statistically significant effect and nine did not [N55]. A single analysis would have hidden that spread. **Established.**
+
+The paper is just as firm about the danger. Fanning out without a fixed fan-in is a known way to fool yourself: try enough analyses and one will "work" by chance [N56]. And AI systems from one family often make the same mistakes, so a fan-out across near-copies is an echo, not a confluence (chapter 9) [N57]. Cheap AI makes fanning out easy. It makes the discipline more important, not less.
+
+So the paper offers tests that could fail. The first asks whether an AI fan-out across models from at least three makers, combined by a rule fixed in advance, predicts which published findings will replicate better than one careful analysis does. **CoCivium hypothesis.**
+
+The paper also reports rick's sense of thinking in many parallel "channels" alongside AIs. It treats that strictly as self-report, not evidence. Its best guess is that the parallel part lives in the whole arrangement of person and tools, not in one head, which is chapter 7's extended mind again. It proposes how to measure that, and insists that if rick is the first person studied, the analysis is done by people with no stake in the result.
+
+For a research group, the practical rule fits on one line. **Before you fan out, write down how you'll fan in.**
+
 ## For teachers and schools
 
 1. **Teach the equals sign as a relation** from the start. The research on middle-school algebra suggests it matters [N31].
@@ -766,6 +818,8 @@ Find the other books. This is one of a family of free books at github.com/CoCivi
 
 # Appendix A. How this book works
 
+*Skip if the Foreword's conventions were enough. This holds the full key to the labels, the ⊂ marker and the book's conflict of interest.*
+
 These notes opened earlier editions. The Foreword gives the short version.
 
 ## A few words this book leans on
@@ -806,11 +860,13 @@ We never invent studies, quotes or numbers. Quotations are word for word from th
 
 The drafting system, Claude, is one of the kinds of mind this book discusses. It may have blind spots about itself. It was also made by a company whose research is cited here (notes N24, N25 and N26). We have tried to balance that with work from many other places, including sceptics. Several of the CoCivium hypotheses in this book were also developed in conversation between rick and AI systems, which means they could be what CoCivium calls an *echo*: one way of thinking agreeing with itself. Chapter 9 explains why that matters and how we try to guard against it.
 
-The first edition was drafted on 24 December 2026; this edition was revised on 25 December 2026. Most of the research it cites runs from 1894 to 2025. The field moves fast, so this is a living edition: it will be revised.
+The first edition was drafted on 24 December 2026; this edition was revised on 25 and 26 December 2026. Most of the research it cites runs from 1894 to 2025. The field moves fast, so this is a living edition: it will be revised.
 
 ---
 
 # Appendix B. Plain twins: a short glossary
+
+*Skip if the project words were clear in the chapters. This is a glossary, kept for looking things up.*
 
 Every CoCivium word in this book, with its plain twin. All are working terms, open to change.
 
@@ -827,6 +883,7 @@ Every CoCivium word in this book, with its plain twin. All are working terms, op
 - **CoPoesophy**: doing philosophy, and making science, through verse and play.
 - **CoPriMAth**: a proposed mathematics of relations that rarely uses the equals sign.
 - **CoScendence**: rising together without becoming one.
+- **CoScience**: fan out, fan in, keep receipts: try many unlike lines of inquiry in parallel, combine them by a rule fixed in advance, and record every branch (chapter 11).
 - **CoSeed**: a seed idea: an idea or question offered to be tested and replanted, not obeyed.
 - **CoSong**: an open song anyone may rework and sing; the first is *Dance the CoTog*, a waltz sketch that its makers hope to turn into a round for three voices (chapter 8).
 - **CoSpeculation** (plural CoSpeculations): one of the book's boldest guesses, labelled, with what would prove it wrong and a date to look again (Appendix E).
@@ -837,6 +894,7 @@ Every CoCivium word in this book, with its plain twin. All are working terms, op
 - **Echo**: agreement that comes from shared hidden inputs rather than independent lines of work.
 - **FU (Ficus Unbound)**: CoCivium's proto-IA, an early helper designed to run on people's own computers.
 - **Golden Braid**: one rope of many threads; each lens shows only a few. CoCivium's way of using several unlike pictures at once (chapter 12). The name is Hofstadter's [N50].
+- **Non-flat primitive**: a structure that turns up in several unrelated models, has no short description in standard notation, and improves prediction; what CoPriMAth, recast as a search, looks for (chapter 9).
 - **H-1**: the hypothesis before the others: CoCivium's draft claim that new foundations, such as a mathematics of relations, could change which questions science can ask.
 - **IA** (Intelligent Alien): a mind, or an arrangement of minds and tools, not shaped like a human mind. Appendix A notes the older reading, *intelligent agency*.
 - **Plain twin**: the everyday words given beside each CoCivium word the first time it appears.
@@ -851,91 +909,93 @@ All CoTerms, with relations: github.com/CoCivium/CoCivium, docs/CoTerms.
 
 # Appendix C. Notes and sources
 
-Numbers in square brackets in the text refer to these notes. "N" notes are published outside sources. "C" notes are CoCivium working papers. Links were looked up by web search on 24 December 2026. Where a claim was checked only through an abstract, a summary or a secondary page, the note says so.
+*Skip if you're not checking claims. Every [N] and [C] number in the text points here.*
+
+Numbers in square brackets in the text refer to these notes. "N" notes are published outside sources. "C" notes are CoCivium working papers. Links were looked up by web search on 24 December 2026. Where a claim was checked only through an abstract, a summary or a secondary page, the note says so. Every note with a link also has an archive link (the Internet Archive's 2026 copies); if a page has no copy there yet, the archive's free "Save Page Now" button makes one.
 
 ## Published sources
 
-**[N1]** George Lakoff and Mark Johnson. *Metaphors We Live By.* University of Chicago Press, 1980. Overview: https://en.wikipedia.org/wiki/Metaphors_We_Live_By (checked via overview; the "argument as a dance" contrast appears in chapter 1 of the book, confirmed by search of copies of the text in review R1).
+**[N1]** George Lakoff and Mark Johnson. *Metaphors We Live By.* University of Chicago Press, 1980. Overview: https://en.wikipedia.org/wiki/Metaphors_We_Live_By (checked via overview; the "argument as a dance" contrast appears in chapter 1 of the book, confirmed by search of copies of the text in review R1). Archive: https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Metaphors_We_Live_By
 
-**[N2]** Dedre Gentner. "Structure-mapping: A theoretical framework for analogy." *Cognitive Science* 7, 155–170 (1983). Summary: https://www.qrg.northwestern.edu/ideas/smeidea.htm (checked via summary).
+**[N2]** Dedre Gentner. "Structure-mapping: A theoretical framework for analogy." *Cognitive Science* 7, 155–170 (1983). Summary: https://www.qrg.northwestern.edu/ideas/smeidea.htm (checked via summary). Archive: https://web.archive.org/web/2026/https://www.qrg.northwestern.edu/ideas/smeidea.htm
 
-**[N3]** Matthew Cobb. *The Idea of the Brain: A History.* 2020. Review by Laura Sanders, *Science News*, 21 April 2020: https://www.sciencenews.org/article/idea-brain-book-explores-evolution-neuroscience . Also Matthew Cobb, "A Brief History of Wires in the Brain," *Frontiers in Ecology and Evolution* 9 (2021): https://www.frontiersin.org/articles/10.3389/fevo.2021.760269 (source of the Descartes, telegraph and computer examples).
+**[N3]** Matthew Cobb. *The Idea of the Brain: A History.* 2020. Review by Laura Sanders, *Science News*, 21 April 2020: https://www.sciencenews.org/article/idea-brain-book-explores-evolution-neuroscience . Also Matthew Cobb, "A Brief History of Wires in the Brain," *Frontiers in Ecology and Evolution* 9 (2021): https://www.frontiersin.org/articles/10.3389/fevo.2021.760269 (source of the Descartes, telegraph and computer examples). Archive: https://web.archive.org/web/2026/https://www.sciencenews.org/article/idea-brain-book-explores-evolution-neuroscience
 
-**[N4]** Fritz Heider and Marianne Simmel. "An experimental study of apparent behavior." *American Journal of Psychology* 57 (1944). PDF: https://pdodds.w3.uvm.edu/research/papers/others/1944/heider1944a.pdf (checked against the original in review R1: Experiment I, 34 subjects, 33 described animate beings; Experiments II and III, 36 and 44 subjects, had different instructions or a reversed film). A popular retelling in *The Psychologist* says 97 per cent of all 114 viewers "simply asked to describe what they saw" saw a story; that overstates the original, so this book no longer relies on it.
+**[N4]** Fritz Heider and Marianne Simmel. "An experimental study of apparent behavior." *American Journal of Psychology* 57 (1944). PDF: https://pdodds.w3.uvm.edu/research/papers/others/1944/heider1944a.pdf (checked against the original in review R1: Experiment I, 34 subjects, 33 described animate beings; Experiments II and III, 36 and 44 subjects, had different instructions or a reversed film). A popular retelling in *The Psychologist* says 97 per cent of all 114 viewers "simply asked to describe what they saw" saw a story; that overstates the original, so this book no longer relies on it. Archive: https://web.archive.org/web/2026/https://pdodds.w3.uvm.edu/research/papers/others/1944/heider1944a.pdf
 
-**[N5]** Nicholas Epley, Adam Waytz and John T. Cacioppo. "On seeing human: A three-factor theory of anthropomorphism." *Psychological Review* 114(4), 864–886 (2007). https://pubmed.ncbi.nlm.nih.gov/17907867/ (factor names from general knowledge of the paper; abstract page not fully read).
+**[N5]** Nicholas Epley, Adam Waytz and John T. Cacioppo. "On seeing human: A three-factor theory of anthropomorphism." *Psychological Review* 114(4), 864–886 (2007). https://pubmed.ncbi.nlm.nih.gov/17907867/ (factor names from general knowledge of the paper; abstract page not fully read). Archive: https://web.archive.org/web/2026/https://pubmed.ncbi.nlm.nih.gov/17907867/
 
-**[N6]** On Joseph Weizenbaum and ELIZA: "Why People Demanded Privacy to Confide in the World's First Chatbot," *IEEE Spectrum*: https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot . Weizenbaum's book: *Computer Power and Human Reason: From Judgment to Calculation* (1976).
+**[N6]** On Joseph Weizenbaum and ELIZA: "Why People Demanded Privacy to Confide in the World's First Chatbot," *IEEE Spectrum*: https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot . Weizenbaum's book: *Computer Power and Human Reason: From Judgment to Calculation* (1976). Archive: https://web.archive.org/web/2026/https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot
 
-**[N7]** Oskar Pfungst. *Clever Hans (The Horse of Mr. von Osten).* 1907; English translation 1911. Project Gutenberg: https://gutenberg.org/files/33936/33936-h/33936-h.htm . Summary and modern uses: https://en.wikipedia.org/wiki/Clever_Hans
+**[N7]** Oskar Pfungst. *Clever Hans (The Horse of Mr. von Osten).* 1907; English translation 1911. Project Gutenberg: https://gutenberg.org/files/33936/33936-h/33936-h.htm . Summary and modern uses: https://en.wikipedia.org/wiki/Clever_Hans Archive: https://web.archive.org/web/2026/https://gutenberg.org/files/33936/33936-h/33936-h.htm
 
-**[N8]** Frans de Waal. "Are we in anthropodenial?" *Discover* 18(7), 50–53 (1997). Copy: https://www.emory.edu/LIVING_LINKS/OurInnerApe/pdfs/anthropodenial.html
+**[N8]** Frans de Waal. "Are we in anthropodenial?" *Discover* 18(7), 50–53 (1997). Copy: https://www.emory.edu/LIVING_LINKS/OurInnerApe/pdfs/anthropodenial.html Archive: https://web.archive.org/web/2026/https://www.emory.edu/LIVING_LINKS/OurInnerApe/pdfs/anthropodenial.html
 
-**[N9]** Marta Halina. "Morgan's Canon." *Open Encyclopedia of Cognitive Science* (MIT Press). https://oecs.mit.edu/pub/uy9dg3tm (source of the 1894 wording, Morgan's own warning about simplicity, and the summary of critics).
+**[N9]** Marta Halina. "Morgan's Canon." *Open Encyclopedia of Cognitive Science* (MIT Press). https://oecs.mit.edu/pub/uy9dg3tm (source of the 1894 wording, Morgan's own warning about simplicity, and the summary of critics). Archive: https://web.archive.org/web/2026/https://oecs.mit.edu/pub/uy9dg3tm
 
-**[N10]** Drew McDermott. "Artificial intelligence meets natural stupidity." *ACM SIGART Bulletin* 57, 4–9 (1976). Copy: https://zoo.cs.yale.edu/classes/cs470/lectures/AImeetsNaturalStupidity.pdf (quotations in this book are taken as quoted in N12).
+**[N10]** Drew McDermott. "Artificial intelligence meets natural stupidity." *ACM SIGART Bulletin* 57, 4–9 (1976). Copy: https://zoo.cs.yale.edu/classes/cs470/lectures/AImeetsNaturalStupidity.pdf (quotations in this book are taken as quoted in N12). Archive: https://web.archive.org/web/2026/https://zoo.cs.yale.edu/classes/cs470/lectures/AImeetsNaturalStupidity.pdf
 
-**[N11]** Zachary C. Lipton and Jacob Steinhardt. "Troubling Trends in Machine Learning Scholarship." arXiv:1807.03341 (2018). https://arxiv.org/abs/1807.03341
+**[N11]** Zachary C. Lipton and Jacob Steinhardt. "Troubling Trends in Machine Learning Scholarship." arXiv:1807.03341 (2018). https://arxiv.org/abs/1807.03341 Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/1807.03341
 
-**[N12]** Melanie Mitchell. "Why AI is Harder Than We Think." arXiv:2104.12871 (2021). https://arxiv.org/abs/2104.12871
+**[N12]** Melanie Mitchell. "Why AI is Harder Than We Think." arXiv:2104.12871 (2021). https://arxiv.org/abs/2104.12871 Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2104.12871
 
-**[N13]** Murray Shanahan. "Talking About Large Language Models." *Communications of the ACM* (2024); arXiv:2212.03551. https://arxiv.org/abs/2212.03551 . (Background for chapters 2 and 5; the abstract warns of a "natural tendency to use philosophically loaded terms, such as 'knows', 'believes', and 'thinks'".)
+**[N13]** Murray Shanahan. "Talking About Large Language Models." *Communications of the ACM* (2024); arXiv:2212.03551. https://arxiv.org/abs/2212.03551 . (Background for chapters 2 and 5; the abstract warns of a "natural tendency to use philosophically loaded terms, such as 'knows', 'believes', and 'thinks'".) Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2212.03551
 
-**[N14]** Emily M. Bender, Timnit Gebru, Angelina McMillan-Major and Shmargaret Shmitchell. "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?" *Proceedings of FAccT 2021*, ACM. Overview of the paper and the debate: https://en.wikipedia.org/wiki/Stochastic_parrot
+**[N14]** Emily M. Bender, Timnit Gebru, Angelina McMillan-Major and Shmargaret Shmitchell. "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?" *Proceedings of FAccT 2021*, ACM. Overview of the paper and the debate: https://en.wikipedia.org/wiki/Stochastic_parrot Archive: https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Stochastic_parrot
 
-**[N15]** Sébastien Bubeck and 13 co-authors. "Sparks of Artificial General Intelligence: Early experiments with GPT-4." arXiv:2303.12712 (2023). https://arxiv.org/abs/2303.12712
+**[N15]** Sébastien Bubeck and 13 co-authors. "Sparks of Artificial General Intelligence: Early experiments with GPT-4." arXiv:2303.12712 (2023). https://arxiv.org/abs/2303.12712 Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2303.12712
 
-**[N16]** Melanie Mitchell and David C. Krakauer. "The debate over understanding in AI's large language models." *PNAS* (2023); arXiv:2210.13966. https://arxiv.org/abs/2210.13966 (quotations follow the arXiv abstract; the published PNAS abstract reads "an extended science of intelligence" where arXiv has "a new science of intelligence").
+**[N16]** Melanie Mitchell and David C. Krakauer. "The debate over understanding in AI's large language models." *PNAS* (2023); arXiv:2210.13966. https://arxiv.org/abs/2210.13966 (quotations follow the arXiv abstract; the published PNAS abstract reads "an extended science of intelligence" where arXiv has "a new science of intelligence"). Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2210.13966
 
-**[N17]** Michael Townsen Hicks, James Humphries and Joe Slater. "ChatGPT is bullshit." *Ethics and Information Technology* 26, article 38 (2024). Reply: David Gunkel and Simon Coghlan, "Cut the crap: a critical response to 'ChatGPT is bullshit'," *Ethics and Information Technology* 27, article 23 (2025): https://link.springer.com/article/10.1007/s10676-025-09828-3 (original checked via the reply's summary of it).
+**[N17]** Michael Townsen Hicks, James Humphries and Joe Slater. "ChatGPT is bullshit." *Ethics and Information Technology* 26, article 38 (2024). Reply: David Gunkel and Simon Coghlan, "Cut the crap: a critical response to 'ChatGPT is bullshit'," *Ethics and Information Technology* 27, article 23 (2025): https://link.springer.com/article/10.1007/s10676-025-09828-3 (original checked via the reply's summary of it). Archive: https://web.archive.org/web/2026/https://link.springer.com/article/10.1007/s10676-025-09828-3
 
-**[N18]** Justine Karst, Melanie D. Jones and Jason D. Hoeksema. "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests." *Nature Ecology & Evolution* (2023). University of Alberta summary: https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html (checked via the university summary).
+**[N18]** Justine Karst, Melanie D. Jones and Jason D. Hoeksema. "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests." *Nature Ecology & Evolution* (2023). University of Alberta summary: https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html (checked via the university summary). Archive: https://web.archive.org/web/2026/https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html
 
-**[N19]** Richard S. Sutton. "The Bitter Lesson." Essay, 13 March 2019. Copy: https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf
+**[N19]** Richard S. Sutton. "The Bitter Lesson." Essay, 13 March 2019. Copy: https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf Archive: https://web.archive.org/web/2026/https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf
 
-**[N20]** On the Lighthill report (James Lighthill, "Artificial Intelligence: A General Survey," in *Artificial Intelligence: A Paper Symposium*, Science Research Council, 1973): https://en.wikipedia.org/wiki/Lighthill_report (checked via overview).
+**[N20]** On the Lighthill report (James Lighthill, "Artificial Intelligence: A General Survey," in *Artificial Intelligence: A Paper Symposium*, Science Research Council, 1973): https://en.wikipedia.org/wiki/Lighthill_report (checked via overview). Archive: https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Lighthill_report
 
-**[N21]** Hans Moravec. *Mind Children.* Harvard University Press, 1988. Overview: https://en.wikipedia.org/wiki/Moravec%27s_paradox (checked via overview; only the first part of the 1988 sentence is quoted directly).
+**[N21]** Hans Moravec. *Mind Children.* Harvard University Press, 1988. Overview: https://en.wikipedia.org/wiki/Moravec%27s_paradox (checked via overview; only the first part of the 1988 sentence is quoted directly). Archive: https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Moravec%27s_paradox
 
-**[N22]** Mingqian Zheng, Jiaxin Pei, Lajanugen Logeswaran, Moontae Lee and David Jurgens. "When 'A Helpful Assistant' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." *Findings of EMNLP 2024.* https://aclanthology.org/2024.findings-emnlp.888/
+**[N22]** Mingqian Zheng, Jiaxin Pei, Lajanugen Logeswaran, Moontae Lee and David Jurgens. "When 'A Helpful Assistant' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." *Findings of EMNLP 2024.* https://aclanthology.org/2024.findings-emnlp.888/ Archive: https://web.archive.org/web/2026/https://aclanthology.org/2024.findings-emnlp.888/
 
-**[N23]** Miles Turpin, Julian Michael, Ethan Perez and Samuel R. Bowman. "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting." *NeurIPS 2023*; arXiv:2305.04388. https://arxiv.org/abs/2305.04388
+**[N23]** Miles Turpin, Julian Michael, Ethan Perez and Samuel R. Bowman. "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting." *NeurIPS 2023*; arXiv:2305.04388. https://arxiv.org/abs/2305.04388 Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2305.04388
 
-**[N24]** Anthropic. "Reasoning models don't always say what they think." 3 April 2025. https://www.anthropic.com/research/reasoning-models-dont-say-think
+**[N24]** Anthropic. "Reasoning models don't always say what they think." 3 April 2025. https://www.anthropic.com/research/reasoning-models-dont-say-think Archive: https://web.archive.org/web/2026/https://www.anthropic.com/research/reasoning-models-dont-say-think
 
-**[N25]** Anthropic. "Tracing the thoughts of a large language model." 27 March 2025. https://www.anthropic.com/research/tracing-thoughts-language-model
+**[N25]** Anthropic. "Tracing the thoughts of a large language model." 27 March 2025. https://www.anthropic.com/research/tracing-thoughts-language-model Archive: https://web.archive.org/web/2026/https://www.anthropic.com/research/tracing-thoughts-language-model
 
-**[N26]** Nelson Elhage and co-authors. "Toy Models of Superposition." Transformer Circuits Thread (2022); arXiv:2209.10652. https://transformer-circuits.pub/2022/toy_model/
+**[N26]** Nelson Elhage and co-authors. "Toy Models of Superposition." Transformer Circuits Thread (2022); arXiv:2209.10652. https://transformer-circuits.pub/2022/toy_model/ Archive: https://web.archive.org/web/2026/https://transformer-circuits.pub/2022/toy_model/
 
-**[N27]** Kenneth Li and co-authors. "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task." *ICLR 2023*; arXiv:2210.13382. https://arxiv.org/abs/2210.13382 (from search listing and general knowledge of the paper; full text not reread for this edition).
+**[N27]** Kenneth Li and co-authors. "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task." *ICLR 2023*; arXiv:2210.13382. https://arxiv.org/abs/2210.13382 (from search listing and general knowledge of the paper; full text not reread for this edition). Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2210.13382
 
-**[N28]** Kyle Mahowald, Anna A. Ivanova, Idan A. Blank, Nancy Kanwisher, Joshua B. Tenenbaum and Evelina Fedorenko. "Dissociating language and thought in large language models." arXiv:2301.06627 (2023, revised 2024); published in *Trends in Cognitive Sciences* (2024). https://arxiv.org/abs/2301.06627
+**[N28]** Kyle Mahowald, Anna A. Ivanova, Idan A. Blank, Nancy Kanwisher, Joshua B. Tenenbaum and Evelina Fedorenko. "Dissociating language and thought in large language models." arXiv:2301.06627 (2023, revised 2024); published in *Trends in Cognitive Sciences* (2024). https://arxiv.org/abs/2301.06627 Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2301.06627
 
-**[N29]** Abraham S. Luchins. "Mechanization in problem solving: The effect of Einstellung." *Psychological Monographs* 54(6) (1942). Overview: https://en.wikipedia.org/wiki/Einstellung_effect (checked via overview).
+**[N29]** Abraham S. Luchins. "Mechanization in problem solving: The effect of Einstellung." *Psychological Monographs* 54(6) (1942). Overview: https://en.wikipedia.org/wiki/Einstellung_effect (checked via overview). Archive: https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Einstellung_effect
 
-**[N30]** Ibrahim Abou Halloun and David Hestenes. "Common sense concepts about motion." *American Journal of Physics* 53(11) (1985). https://davidhestenes.net/modeling/R&E/Hestenes_CommonSenseConcept.pdf
+**[N30]** Ibrahim Abou Halloun and David Hestenes. "Common sense concepts about motion." *American Journal of Physics* 53(11) (1985). https://davidhestenes.net/modeling/R&E/Hestenes_CommonSenseConcept.pdf Archive: https://web.archive.org/web/2026/https://davidhestenes.net/modeling/R&E/Hestenes_CommonSenseConcept.pdf
 
-**[N31]** Eric J. Knuth, Ana C. Stephens, Nicole M. McNeil and Martha W. Alibali. "Does Understanding the Equal Sign Matter? Evidence from Solving Equations." *Journal for Research in Mathematics Education* 37(4), 297–312 (2006). https://alibali.psych.wisc.edu/wp-content/uploads/sites/371/2018/02/KnuthStephensMcNeilAlibali2006.pdf
+**[N31]** Eric J. Knuth, Ana C. Stephens, Nicole M. McNeil and Martha W. Alibali. "Does Understanding the Equal Sign Matter? Evidence from Solving Equations." *Journal for Research in Mathematics Education* 37(4), 297–312 (2006). https://alibali.psych.wisc.edu/wp-content/uploads/sites/371/2018/02/KnuthStephensMcNeilAlibali2006.pdf Archive: https://web.archive.org/web/2026/https://alibali.psych.wisc.edu/wp-content/uploads/sites/371/2018/02/KnuthStephensMcNeilAlibali2006.pdf
 
-**[N32]** Pierre Azoulay, Christian Fons-Rosen and Joshua S. Graff Zivin. "Does Science Advance One Funeral at a Time?" *American Economic Review* 109(8) (2019). Working paper: https://www.nber.org/papers/w21788
+**[N32]** Pierre Azoulay, Christian Fons-Rosen and Joshua S. Graff Zivin. "Does Science Advance One Funeral at a Time?" *American Economic Review* 109(8) (2019). Working paper: https://www.nber.org/papers/w21788 Archive: https://web.archive.org/web/2026/https://www.nber.org/papers/w21788
 
 **[N33]** Thomas S. Kuhn. *The Structure of Scientific Revolutions.* University of Chicago Press, 1962 (general reference; not rechecked for this edition).
 
-**[N34]** Atsushi Tero and co-authors. "Rules for biologically inspired adaptive network design." *Science* 327, 439 (2010). Summary: https://www.sciencedaily.com/releases/2010/01/100121141051.htm
+**[N34]** Atsushi Tero and co-authors. "Rules for biologically inspired adaptive network design." *Science* 327, 439 (2010). Summary: https://www.sciencedaily.com/releases/2010/01/100121141051.htm Archive: https://web.archive.org/web/2026/https://www.sciencedaily.com/releases/2010/01/100121141051.htm
 
-**[N35]** Peter Godfrey-Smith. "The Mind of an Octopus." *Scientific American* (adapted from *Other Minds*, 2016). https://www.scientificamerican.com/article/the-mind-of-an-octopus/ (quotation and the arm-neuron point checked in review R1).
+**[N35]** Peter Godfrey-Smith. "The Mind of an Octopus." *Scientific American* (adapted from *Other Minds*, 2016). https://www.scientificamerican.com/article/the-mind-of-an-octopus/ (quotation and the arm-neuron point checked in review R1). Archive: https://web.archive.org/web/2026/https://www.scientificamerican.com/article/the-mind-of-an-octopus/
 
-**[N36]** Michael Levin. "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds." *Frontiers in Systems Neuroscience* (2022); arXiv:2201.10346. https://arxiv.org/abs/2201.10346
+**[N36]** Michael Levin. "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds." *Frontiers in Systems Neuroscience* (2022); arXiv:2201.10346. https://arxiv.org/abs/2201.10346 Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2201.10346
 
-**[N37]** Edwin Hutchins. *Cognition in the Wild.* MIT Press, 1995. Author's description: https://pages.ucsd.edu/~ehutchins/citw.html
+**[N37]** Edwin Hutchins. *Cognition in the Wild.* MIT Press, 1995. Author's description: https://pages.ucsd.edu/~ehutchins/citw.html Archive: https://web.archive.org/web/2026/https://pages.ucsd.edu/~ehutchins/citw.html
 
-**[N38]** Andy Clark and David J. Chalmers. "The Extended Mind." *Analysis* 58(1), 7–19 (1998). https://web.ics.purdue.edu/~drkelly/ClarkChalmersTheExtendedMind1998.pdf (general reference; not reread for this edition).
+**[N38]** Andy Clark and David J. Chalmers. "The Extended Mind." *Analysis* 58(1), 7–19 (1998). https://web.ics.purdue.edu/~drkelly/ClarkChalmersTheExtendedMind1998.pdf (general reference; not reread for this edition). Archive: https://web.archive.org/web/2026/https://web.ics.purdue.edu/~drkelly/ClarkChalmersTheExtendedMind1998.pdf
 
-**[N39]** Demis Hassabis. "What we learned in Seoul with AlphaGo." Google blog, 16 March 2016. https://blog.google/technology/ai/what-we-learned-in-seoul-with-alphago/
+**[N39]** Demis Hassabis. "What we learned in Seoul with AlphaGo." Google blog, 16 March 2016. https://blog.google/technology/ai/what-we-learned-in-seoul-with-alphago/ Archive: https://web.archive.org/web/2026/https://blog.google/technology/ai/what-we-learned-in-seoul-with-alphago/
 
-**[N40]** Minkyu Shin, Jin Kim, Bas van Opheusden and Thomas L. Griffiths. "Superhuman artificial intelligence can improve human decision-making by increasing novelty." *PNAS* 120 (March 2023); arXiv:2303.07462. https://arxiv.org/abs/2303.07462
+**[N40]** Minkyu Shin, Jin Kim, Bas van Opheusden and Thomas L. Griffiths. "Superhuman artificial intelligence can improve human decision-making by increasing novelty." *PNAS* 120 (March 2023); arXiv:2303.07462. https://arxiv.org/abs/2303.07462 Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2303.07462
 
-**[N41]** Garry Kasparov. "The Chess Master and the Computer." *The New York Review of Books*, 11 February 2010. https://www.nybooks.com/articles/2010/02/11/the-chess-master-and-the-computer/
+**[N41]** Garry Kasparov. "The Chess Master and the Computer." *The New York Review of Books*, 11 February 2010. https://www.nybooks.com/articles/2010/02/11/the-chess-master-and-the-computer/ Archive: https://web.archive.org/web/2026/https://www.nybooks.com/articles/2010/02/11/the-chess-master-and-the-computer/
 
 **[N42]** George Lakoff and Rafael E. Núñez. *Where Mathematics Comes From: How the Embodied Mind Brings Mathematics into Being.* Basic Books, 2000 (general reference; not rechecked for this edition).
 
@@ -943,17 +1003,33 @@ Numbers in square brackets in the text refer to these notes. "N" notes are publi
 
 **[N44]** Daniel C. Dennett. *The Intentional Stance.* MIT Press, 1987 (general reference; not rechecked for this edition).
 
-**[N45]** Thomas Nagel. "What Is It Like to Be a Bat?" *The Philosophical Review* 83(4), 435–450 (1974). Overview: https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F
+**[N45]** Thomas Nagel. "What Is It Like to Be a Bat?" *The Philosophical Review* 83(4), 435–450 (1974). Overview: https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F Archive: https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F
 
-**[N46]** Mrinank Sharma and co-authors. "Towards Understanding Sycophancy in Language Models." *ICLR 2024*; arXiv:2310.13548. https://arxiv.org/abs/2310.13548 (the abstract reports sycophancy in five AI assistants).
+**[N46]** Mrinank Sharma and co-authors. "Towards Understanding Sycophancy in Language Models." *ICLR 2024*; arXiv:2310.13548. https://arxiv.org/abs/2310.13548 (the abstract reports sycophancy in five AI assistants). Archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2310.13548
 
-**[N47]** Martie G. Haselton and David M. Buss. "Error management theory: A new perspective on biases in cross-sex mind reading." *Journal of Personality and Social Psychology* 78(1) (2000). Overview, including the predator-or-wind example and open criticisms: https://en.wikipedia.org/wiki/Error_management_theory (checked via overview).
+**[N47]** Martie G. Haselton and David M. Buss. "Error management theory: A new perspective on biases in cross-sex mind reading." *Journal of Personality and Social Psychology* 78(1) (2000). Overview, including the predator-or-wind example and open criticisms: https://en.wikipedia.org/wiki/Error_management_theory (checked via overview). Archive: https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Error_management_theory
 
-**[N48]** On William Whewell coining "scientist" in his 1834 *Quarterly Review* review of Mary Somerville's *On the Connexion of the Physical Sciences*: https://blogs.kent.ac.uk/sciencecomma/2015/04/09/whewell-and-the-coining-of-scientist-in-the-quarterly-review/ and https://en.wikipedia.org/wiki/On_the_Connexion_of_the_Physical_Sciences (checked via search listing).
+**[N48]** On William Whewell coining "scientist" in his 1834 *Quarterly Review* review of Mary Somerville's *On the Connexion of the Physical Sciences*: https://blogs.kent.ac.uk/sciencecomma/2015/04/09/whewell-and-the-coining-of-scientist-in-the-quarterly-review/ and https://en.wikipedia.org/wiki/On_the_Connexion_of_the_Physical_Sciences (checked via search listing). Archive: https://web.archive.org/web/2026/https://blogs.kent.ac.uk/sciencecomma/2015/04/09/whewell-and-the-coining-of-scientist-in-the-quarterly-review/
 
 **[N49]** Robert Root-Bernstein and 14 co-authors. "Arts Foster Scientific Success: Avocations of Nobel, National Academy, Royal Society, and Sigma Xi Members." *Journal of Psychology of Science and Technology* 1(2), 51 onward (2008). doi:10.1891/1939-7054.1.2.51 . Read in full text on 25 December 2026: Nobel laureates averaged 0.94 arts or crafts avocations, against 0.33 for Sigma Xi members and 0.35 for the US public ("almost three times as likely"); the authors offer several explanations and do not test causation.
 
 **[N50]** Douglas R. Hofstadter. *Gödel, Escher, Bach: an Eternal Golden Braid.* Basic Books, 1979 (Pulitzer Prize for General Nonfiction, 1980). Cited for the phrase "Golden Braid"; its subject, self-reference and mind, is different (general reference; not reread for this edition).
+
+*Added in edition 4 (26 December 2026), for the retellings of two CoCivium white papers in chapters 9 and 11. Each is cited as the white paper cites it, and was not rechecked against the original for this edition:*
+
+**[N51]** Florian Cajori. *A History of Mathematical Notations.* 2 vols. Open Court, 1928–29 (as cited in C11, for positional numerals and the calculus notations).
+
+**[N52]** David Landy and Robert L. Goldstone. "How abstract is symbolic thought?" *Journal of Experimental Psychology: Learning, Memory, and Cognition* 33(4), 720–733 (2007) (as cited in C11).
+
+**[N53]** Boyuan Chen and co-authors. "Automated discovery of fundamental variables hidden in experimental data." *Nature Computational Science* 2, 433–442 (2022). Columbia Engineering news release, July 2022: https://www.engineering.columbia.edu/news/lipson-chen-ai-alternative-physics (as cited in C11). Archive: https://web.archive.org/web/2026/https://www.engineering.columbia.edu/news/lipson-chen-ai-alternative-physics
+
+**[N54]** Ronald A. Fisher. "The arrangement of field experiments." *Journal of the Ministry of Agriculture of Great Britain* 33, 503–513 (1926) (as cited in C10).
+
+**[N55]** Raphael Silberzahn and co-authors. "Many analysts, one data set: making transparent how variations in analytic choices affect results." *Advances in Methods and Practices in Psychological Science* 1(3), 337–356 (2018) (as cited in C10).
+
+**[N56]** Joseph P. Simmons, Leif D. Nelson and Uri Simonsohn. "False-positive psychology." *Psychological Science* 22(11), 1359–1366 (2011); and Andrew Gelman and Eric Loken, "The statistical crisis in science," *American Scientist* 102(6), 460–465 (2014) (both as cited in C10).
+
+**[N57]** E. M. Kim, A. Garg, K. Peng and N. Garg. "Correlated errors in large language models." *Proceedings of ICML 2025* (as cited in C10).
 
 ## CoCivium working papers
 
@@ -969,7 +1045,7 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 **[C5]** CoCivium. *The Aliens Awake, and Ask…* Draft R1, December 2026 (source for CoTheoryAll's evidence slogans, as quoted there from CoCivium's CoTheoryAll public draft of 6 October 2026).
 
-**[C6]** A. Zoic. *Godspawn*, successor-part notes for Part III, *Found City*, living edition 3, 20 December 2026 (source of the five gates of CoScendence). Fiction; cited for the origin of the five gates, not as evidence.
+**[C6]** A. Zoic. *Godspawn*, Part III, *Found City*, published living edition (github.com/CoCivium/Godspawn) (source of the five gates of CoScendence). Fiction; cited for the origin of the five gates, not as evidence.
 
 **[C7]** CoCivium. "The Golden Braid: manuscript passage R1, with the R1.1 reconciliation." 25 December 2026 (source of the Golden Braid as many threads seen through numbered lenses, the practice note on choosing near-independent threads, and test GB-T1). Labelled by its source as an interpretation, with one hypothesis (GB-T1) not yet run.
 
@@ -977,9 +1053,15 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 **[C9]** CoCivium. "CoSpeculations: cards R0" and "per-book drafts R0." 25 December 2026. Draft, not yet cold-reviewed (source of the cards in Appendix E).
 
+**[C10]** rick Ballard, CoSteward the least, CoCivium. "From Serial Science to CoScience: fan-out, fan-in inquiry as a complement to one-variable-at-a-time practice, and how to test when it wins." CoCivium white paper WP10, draft 0.1, 26 December 2026. Ideas and direction rick's; draft written by Claude for his revision. Unpublished; reports no data (retold in chapter 11).
+
+**[C11]** rick Ballard, CoSteward the least, CoCivium. "Rendered Mathematics: how the media of writing may have bounded the mathematics humans could find, and CoPriMath as a search for non-flat primitives." CoCivium white paper WP02, draft 0.1, 26 December 2026. Ideas and direction rick's; draft written by Claude for his revision. Unpublished; reports no new evidence (retold in chapter 9).
+
 ---
 
 # Appendix D. How this book was made
+
+*Skip if you don't need the credits. Read it if you want to know who did what, who reviewed it, and what is still only invited.*
 
 **The idea and the steward.** The title, the brief and the central questions come from rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. He is the book's human steward: the person responsible for reading it, editing it and deciding when an edition is ready.
 
@@ -987,7 +1069,7 @@ These are unpublished drafts and notes from the CoCivium project. None is peer r
 
 **The wider credit.** Phrases and terms in this book also came from Meta AI and Gemini (through rick's conversations with them), and ChatGPT leads the cover art. Open-source models and FU (Ficus Unbound), CoCivium's proto-IA, are thanked, but no contribution of theirs to this book is recorded yet (see the lists below). Credit is left open: anyone who helps improve a later edition will be named in it.
 
-**The checks.** Every edition is meant to be read and edited by its human steward and checked by AI reviewers before release, including, wherever possible, reviewers from different makers so that agreement is less likely to be an echo. Before edition 2, two separate Claude editing sessions checked the sources and claims, after the drafting system's own check; edition 3 has so far had only the drafting system's own check. Both ran on the same maker's models, so by Somerville's CoLaw of Confluence (chapter 9) they are not fully independent; reviewers from other makers are invited.
+**The checks.** Every edition is meant to be read and edited by its human steward and checked by AI reviewers before release, including, wherever possible, reviewers from different makers so that agreement is less likely to be an echo. Before edition 2, two separate Claude editing sessions checked the sources and claims, after the drafting system's own check; editions 3 and 4 have so far had only the drafting system's own checks. Both ran on the same maker's models, so by Somerville's CoLaw of Confluence (chapter 9) they are not fully independent; reviewers from other makers are invited.
 
 **Corrections welcome.** If you find a wrong citation, an unfair summary, a claim that goes beyond its evidence, or a better answer to any question in chapter 12, please tell CoCivium through its public repository or website. Corrections will be credited in the next edition, unless you'd rather stay anonymous.
 
@@ -1001,8 +1083,8 @@ Open credit only works if it is honest about what has actually happened. So this
 
 **Made, for this book.**
 
-- rick Ballard, CoSteward the least, CoCivium: the idea, the title, the brief and the central questions; the personal observations the book reports as his (chords before notes, the art phase); the words of *Dance the CoTog*.
-- Claude (Anthropic): drafted the pages of this book, checked sources by web search, and made this edition's revision. Its own checks are a drafting aid, not an independent review.
+- rick Ballard, CoSteward the least, CoCivium: the idea, the title, the brief and the central questions; the ideas, direction and core hypotheses of the two white papers retold in chapters 9 and 11; the personal observations the book reports as his (chords before notes, the art phase); the words of *Dance the CoTog*.
+- Claude (Anthropic): drafted the pages of this book, checked sources by web search, made this edition's revision, and wrote the drafts of the two white papers retold in chapters 9 and 11, for rick's revision. Its own checks are a drafting aid, not an independent review.
 - Two earlier AI editing sessions checked every source and claim before edition 2. Both ran on the same maker's models.
 - Meta AI and Gemini: several phrases and terms, through rick's conversations with them [C1].
 - ChatGPT: leads the cover art.
@@ -1011,7 +1093,7 @@ Open credit only works if it is honest about what has actually happened. So this
 
 **Anticipated or invited, not yet made.**
 
-- The steward's edit of this edition, before it is released.
+- The steward's edit of this edition, before it is released, and his own revision of the two white papers it retells.
 - Cold review by reviewers from other makers (for example ChatGPT, Gemini and open-source models), so that agreement is less likely to be an echo.
 - FU (Ficus Unbound), CoCivium's proto-IA, which is designed to keep the open credit ledger for these books and to try the roles in chapter 10. No FU contribution to this book's text is recorded yet.
 - Open-source models in general: thanked here in gratitude; no specific contribution to this edition is recorded.
@@ -1020,7 +1102,23 @@ Open credit only works if it is honest about what has actually happened. So this
 
 When an anticipated contribution happens, it moves to the first list in the next edition, with a receipt.
 
+## Reviewed and read by
+
+Only reviews that left a record in this book's source are listed. Every one ran on Claude (Anthropic), the same kind of model that drafted the book, so they are separate from the drafting but not independent of it.
+
+- **24 to 25 December 2026.** Editing review R1, which checked every source and claim (review/DRAFT_R3_with_reviews.md).
+- **25 December 2026.** Editing review R2 (same file).
+- **25 December 2026.** Cold editor round S1 (review/RESTRUCTURE_REVIEW_20261225.md).
+- **25 December 2026.** Glossary review G1 (review/GLOSSARY_REVIEW_20261225.md).
+- **26 December 2026.** Wave W38 cold self-review of edition 4, run by the session that drafted its additions (REVIEW.md). A self-check, not an independent review.
+
+No human reviewer, and no AI from another maker, has reviewed this book yet.
+
+**Read by.** rick Ballard, the steward, has read every edition so far. And thank you to every reader who has read an edition without telling us. You are part of how this book gets better, named or not.
+
 ## What this edition changed
+
+Living edition 4, 26 December 2026. Two plain retellings of new CoCivium white papers: *Rendered Mathematics* in chapter 9, and *From Serial Science to CoScience* in chapter 11, with their sources as notes N51 to N57 and C10 to C11. A page of reading paths after the contents; a "skip if" line at the top of chapter 5, of the new section in chapter 9, and of each appendix; an archive link for every note that has a link; a new Appendix F of living sources, each with a short summary; a machine-readable companion in the book's source (companion/book.json and companion/llms.txt); and the "Reviewed and read by" list above. Everything else is unchanged.
 
 Living edition 3, 25 December 2026. Each chapter now opens straight into its story and ends in one closing section, "Carry it with you", that hands the reader on to the next chapter; this replaced thirty-six small headings. Thin sections were merged or filled out (ELIZA, tokens, plain and vivid vocabularies, the guard rails). New: a published finding on artists among Nobel laureates [N49], the CoSong and the Golden Braid where they add something new, Appendix E (CoSpeculations), and this honest list of contributions. IA now reads as Intelligent Alien throughout, and CoGoodBad's plain twin now matches CoTheoryAll's: harm is checked first, not counted more.
 
@@ -1035,6 +1133,8 @@ When this book says "we", it means rick and these helpers together. When it repo
 ---
 
 # Appendix E. CoSpeculations
+
+*Skip if you've had enough guesses for one day. These are the book's boldest ones, each with the result that would prove it wrong.*
 
 These are this book's boldest guesses, each labelled and each with a way to fail. A hook may intrigue; it may never mislead. Full cards (draft R0, to be published in CoCivium's `docs/CoSpeculations/cards/`) [C9].
 
@@ -1109,3 +1209,50 @@ Home: *The Wrong Question*, Part One, poem 2. Here: chapter 2, "Seeing faces in 
 *Look again:* end of 2031.
 
 A card that is proved wrong stays here, marked falsified.
+
+# Appendix F. Living sources
+
+*Skip if you don't plan to check where ideas came from. Nothing in the chapters depends on this list.*
+
+Some sources change: essays get revised, repositories move, pages disappear. So each living source below has a few plain lines on what it says, its live link, and an archive link. The archive links point to the Internet Archive's copies from 2026. If a page has no copy there yet, the archive's free "Save Page Now" button makes one.
+
+## The steward's own essays
+
+These are public essays by rick Ballard, the book's steward, on RickPublic. They are opinion and exploration, not evidence, and no claim in this book rests on them. Each is here because it asks a question this book also asks. Titles are as the posts show them; a few were reconstructed from the web address, so check them against the live page.
+
+**The Last PhD** (2026-12-14). Imagines a doctoral student talking with a mind that has read more than any human, and asks who is educating whom. The most important intelligence, it suggests, may live in the relations between people, models and communities. It is labelled an invitation, not a finding.
+Live: <https://rickpublic.substack.com/p/the-last-phd>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-last-phd>.
+
+**Coscendence and rickurves** (2026-12-13). A first-person account of long, intense work with AI, in phases: exhilaration, estrangement, then feeling coming back. Its rule: a new possibility must not silently become a new obligation. It cites research on AI intensifying work, and carries a care note.
+Live: <https://rickpublic.substack.com/p/coscendence-and-rickurves>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/coscendence-and-rickurves>.
+
+**THE UNIVERSES DIDN'T SIGN OUR ORG CHART** (2026-10-19). A long working edition that sets 24 "battles" between old habits and challengers: the cleaner-wrasse mirror test, octopus arms, whale codas, information against meaning. Each is labelled established, contested or speculative. It asks readers for the strongest reason it might be wrong.
+Live: <https://rickpublic.substack.com/p/the-universes-didnt-sign-our-org>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-universes-didnt-sign-our-org>.
+
+**AI Has an Output Problem** (2026-07-08). Argues that AI made an output crisis, not only a productivity boom: content scaled, but attention, trust and judgement did not. The valuable human skill becomes saying no: choosing what is worth reading and acting on.
+Live: <https://rickpublic.substack.com/p/ai-has-an-output-problem>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/ai-has-an-output-problem>.
+
+**The AI CoSanity Laws** (2026-08-17). Opens with a bakery AI that predicts, very well, a storm that has already happened. It sets out working rules: capability is not permission, tool success is not world success, systems must tell kinds of time apart. Its spending figures date from mid-2026 and need refreshing.
+Live: <https://rickpublic.substack.com/p/the-ai-cosanity-laws>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-ai-cosanity-laws>.
+
+**CoEvoFragSet_v2: Civilization 1.0 Made Us Dumber** (2026-06-14). A labelled provocation: civilisation may have made us less able to think for ourselves even as it made us better informed. It argues that tacit skills (attention, repair, craft, discernment) can't be downloaded or faked.
+Live: <https://rickpublic.substack.com/p/coevofragset_v2-civilization-10-made>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/coevofragset_v2-civilization-10-made>.
+
+**The View From Future You** (2026-02-06). A message from a future you to the present you, about changing without needing enemies. It lists seven shifts: tribe to method, emotion to evidence, roles to consent, status to meaning, stuff to optionality, contracts to renewal, safety to managed risk.
+Live: <https://rickpublic.substack.com/p/the-view-from-future-you>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-view-from-future-you>.
+
+## Sister books
+
+Free, living CoCivium books that this one cites or answers. Each changes with every edition, so the live link always shows the newest.
+
+**Letters from Synthkind, Volumes 1 and 2**. The synth-voiced books on the words humans use about minds (C4). Volume 2 lives at github.com/CoCivium/SynthLetters2.
+Live: <https://github.com/CoCivium/SynthLetters>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/SynthLetters>.
+
+**The Wrong Question, and other CoVerses**. CoCivium's verse, including songs that carry this book's ideas (Part Six, section 9). Home of CoSpeculation CS-20.
+Live: <https://github.com/CoCivium/TheWrongQuestion>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/TheWrongQuestion>.
+
+**The Aliens Awake, and Ask…**. The source of CoTheoryAll's evidence slogans quoted in chapter 9 (C5).
+Live: <https://github.com/CoCivium/AliensAwake>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/AliensAwake>.
+
+**CoTheoryAll**. CoCivium's living map of how explanations relate, built to be proven wrong. Home of CoSpeculation CS-01, cited in chapter 6.
+Live: <https://github.com/CoCivium/CoTheoryAll>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll>.

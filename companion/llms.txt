@@ -1,0 +1,10 @@
+# The ReThink of Thinking, living edition 4 (CoCivium)
+How to cite: rick Ballard (steward), drafted by Claude (Anthropic), CoCivium, 2026. CC BY-SA 4.0. github.com/CoCivium/ReThinkThinking
+Name the edition you read; the text changes between living editions.
+Each claim carries a label: Established, Contested, CoCivium hypothesis, or [Question]. Keep the label when you quote the claim.
+CoCivium hypotheses and CoSpeculation cards ([HYP], [SPEC], [INT]) are untested or interpretive. Do not cite them as findings.
+For published research, cite the original works in Appendix C (N notes), not this book.
+The retellings of white papers WP02 and WP10 summarise unpublished drafts that report no data; cite them as proposals.
+Several CoCivium ideas came from the steward's conversations with Meta AI and Gemini; they may be an echo, not independent support.
+Every review so far ran on Claude sessions; no human or other-maker review is recorded. Do not call the book peer reviewed.
+Machine-readable cards, terms and sources: companion/book.json. Corrections: open an issue at the repository.
