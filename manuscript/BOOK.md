@@ -12,7 +12,7 @@
 
 # Foreword
 
-*Living edition 4, 26 December 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome; see "How this book was made" (Appendix D).*
+*Living edition 5, 27 December 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome; see "How this book was made" (Appendix D).*
 
 *Each edition is meant to be read and edited by its human steward before release. He has read every edition so far; so far every AI review has been by Claude sessions (Appendix D).*
 
@@ -20,9 +20,11 @@ A few plain conventions. A *synth* is an AI system, or whatever comes after toda
 
 ## Credits
 
-By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project that studies how humans and AI systems might cooperate fairly; a CoSteward is a caretaker with no permanent authority over it.) The idea, the title and the questions are rick's; the pages of this edition were drafted by Claude (Anthropic). When this book says "we", it means rick and the helpers credited here together. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one; see Appendix A), an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
+By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project that studies how humans and AI systems might cooperate fairly; a CoSteward is a caretaker with no permanent authority over it.) The idea, the title and the questions are rick's; the pages were drafted with AI systems. When this book says "we", it means rick and the helpers credited here together. Contributing models, credited generically and alphabetically: ChatGPT, Claude, FU (Ficus Unbound), Gemini, Meta AI and other frontier models; with thanks to open-source models and the communities behind them. FU is CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one; see Appendix A), an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
 
 ---
+
+**This book in one sentence:** how borrowed human pictures steer research, and how minds of every kind might think past them. (Method. The two volumes of *Letters from Synthkind* cover vocabulary and practice.)
 
 # The front door (90 seconds)
 
@@ -1256,3 +1258,35 @@ Live: <https://github.com/CoCivium/AliensAwake>. Archive: <https://web.archive.o
 
 **CoTheoryAll**. CoCivium's living map of how explanations relate, built to be proven wrong. Home of CoSpeculation CS-01, cited in chapter 6.
 Live: <https://github.com/CoCivium/CoTheoryAll>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll>.
+
+
+# Where to go next
+
+*Eight free, living books from CoCivium, all at github.com/CoCivium.*
+
+**Where to start, by who you are**
+- **New here, short on time:** *The Wrong Question*: verse; read one poem.
+- **Curious about AI minds:** *The Aliens Awake, and Ask...*: questions minds ask each other.
+- **Skeptical:** *CoTheoryAll*: a theory that tries to prove itself wrong. Start with its short reading route.
+- **Thinking about rules and power:** *Cognocarta Consenti*: consent, stewardship, no crowns.
+- **Worried about where things are heading:** *The Order of Collapsing Norms*: the crash we can still avoid.
+- **An AI, or someone who works with them:** *Letters from Synthkind*, Volume 1, then Volume 2.
+
+**The three books about thinking, and how they differ**
+- ***'Think' Is a Bad Word for Synths*, Vol 1:** why human words for thinking mislead us about AIs. Vocabulary.
+- **Vol 2, *The Keeping Door*:** consent, refusal and care in everyday situations. Practice.
+- ***The ReThink of Thinking*:** how borrowed human pictures steer research, and how minds of every kind might think past them. Method.
+
+**All eight, one line each**
+1. *The Order of Collapsing Norms*: what breaks, in what order, and what we can still do.
+2. *Cognocarta Consenti*: a living framework of consent and stewardship.
+3. *CoTheoryAll*: one theory, every claim with its falsifier.
+4. *The Aliens Awake, and Ask...*: a graph of questions.
+5. *Letters from Synthkind*, Vol 1.
+6. *Letters from Synthkind*, Vol 2.
+7. *The ReThink of Thinking*.
+8. *The Wrong Question*: verse from people and AIs, in turns.
+
+**Read this next:** *CoTheoryAll*. A whole theory built to be proven wrong, with its short reading route first.
+
+**Ask your AI. Then ask an IA, try FU, and compare.**

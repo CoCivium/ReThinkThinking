@@ -1,4 +1,4 @@
-# The ReThink of Thinking, living edition 4 (CoCivium)
+# The ReThink of Thinking, living edition 5 (CoCivium)
 How to cite: rick Ballard (steward), drafted by Claude (Anthropic), CoCivium, 2026. CC BY-SA 4.0. github.com/CoCivium/ReThinkThinking
 Name the edition you read; the text changes between living editions.
 Each claim carries a label: Established, Contested, CoCivium hypothesis, or [Question]. Keep the label when you quote the claim.
